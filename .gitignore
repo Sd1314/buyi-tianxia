@@ -1,0 +1,14 @@
+.godot/
+out/
+tmp/
+__pycache__/
+*.tmp
+
+# Local exports and editor caches
+*.pck
+*.wasm
+*.wasm.gz
+.DS_Store
+*.user
+.env
+.env.*

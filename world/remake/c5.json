@@ -1,0 +1,214 @@
+{
+  "c5m1": {
+    "style_card": "护种车 · 抢在快马之前",
+    "triggers": [55,454,882,1148,1377,1858,2324,2590],
+    "checkpoints": [75,434,862,1128,1357,1838,2304,2570],
+    "waves": [
+      [{"id":"scout","x":284,"y":282,"name":"踏青哨"},{"id":"rider","x":421,"y":219,"name":"巡麦骑"}],
+      [{"id":"spear","x":629,"y":278,"name":"拦车枪卒"},{"id":"scout","x":719,"y":214,"name":"过垄游哨"},{"id":"archer","x":825,"y":272,"name":"压田弓手"}],
+      [{"id":"rider","x":1039,"y":283,"name":"抢种骑"},{"id":"raider","x":1119,"y":218,"name":"拽车悍卒"}],
+      [{"id":"scout","x":1281,"y":216,"name":"翻车手"},{"id":"spear","x":1357,"y":281,"name":"拦车枪卒"}],
+      [{"id":"elite","x":1593,"y":254},{"id":"spear","x":1706,"y":287,"name":"护旗枪卒"},{"id":"banner","x":1799,"y":211,"name":"催收旗"}],
+      [{"id":"guard","x":2046,"y":222,"name":"粮道督卫"},{"id":"rider","x":2234,"y":281,"name":"白马残骑"},{"id":"trap","x":2133,"y":220,"name":"截车地刺"}],
+      [{"id":"raider","x":2461,"y":282,"name":"拽车悍卒"},{"id":"scout","x":2556,"y":211,"name":"翻车手"}],
+      [{"id":"duelist","x":2732,"y":212,"name":"督粮剑客"},{"id":"rider","x":2868,"y":282,"name":"抢种骑"},{"id":"archer","x":2908,"y":218,"name":"压田弓手"}]
+    ],
+    "stagecraft": [
+      {"kind":"beacon","gate":454,"x":555,"y":220,"label":"摇谷架","action_label":"摇架召援"},
+      {"kind":"supplies","gate":1377,"x":1563,"y":285,"label":"田边粥"},
+      {"kind":"winch","gate":2590,"x":2684,"y":283,"label":"翻草垛","radius":211}
+    ]
+  },
+  "c5m2": {
+    "style_card": "借石破垒 · 听水换路",
+    "triggers": [87,335,584,829,1029,1336,1665,2123],
+    "checkpoints": [75,315,564,809,1009,1316,1645,2103],
+    "waves": [
+      [{"id":"hammer","x":297,"y":255,"name":"垒头力士"},{"id":"scout","x":251,"y":219,"name":"量水哨"}],
+      [{"id":"shield","x":467,"y":280,"name":"堤上盾役"},{"id":"crossbow","x":565,"y":219,"name":"巡堤弩手"}],
+      [{"id":"raider","x":720,"y":218,"name":"堤工悍卒"},{"id":"spear","x":806,"y":280,"name":"梁营枪卒"}],
+      [{"id":"scout","x":967,"y":282,"name":"量水哨"},{"id":"archer","x":1016,"y":214,"name":"崖上弓手"}],
+      [{"id":"raider","x":1176,"y":282,"name":"堤工悍卒"},{"id":"banner","x":1304,"y":216,"name":"水口旗"},{"id":"spear","x":1240,"y":248,"name":"梁营枪卒"}],
+      [{"id":"guard","x":1486,"y":220,"name":"护堤营铁卫"},{"id":"raider","x":1589,"y":283,"name":"堤工悍卒"}],
+      [{"id":"hammer","x":1851,"y":277,"name":"压垒重甲"},{"id":"scout","x":1930,"y":214,"name":"报汛哨"},{"id":"captain","x":2031,"y":227,"name":"守垒都伯"}],
+      [{"id":"xiangmeng","x":2454,"y":247}]
+    ],
+    "stagecraft": [
+      {"kind":"beacon","gate":1029,"x":1125,"y":218,"label":"应汛锣","action_label":"鸣号召援"},
+      {"kind":"winch","gate":2123,"x":2298,"y":281,"label":"卸垒索","radius":214,"action_label":"拉索削项猛守势"}
+    ]
+  },
+  "c5m3": {
+    "style_card": "八门各有一险 · 寻渠破印",
+    "triggers": [69,385,603,814,1005,1210,1434,1658,2078],
+    "checkpoints": [75,365,583,794,985,1190,1414,1638,2058],
+    "waves": [
+      [{"id":"trap","x":312,"y":276,"name":"生门地刺"},{"id":"monk","x":233,"y":219,"name":"执阵使"},{"id":"banner","x":366,"y":263,"name":"引路幡"}],
+      [{"id":"monk","x":519,"y":280,"name":"景门执阵使"},{"id":"assassin","x":586,"y":216,"name":"扮影客"}],
+      [{"id":"trap","x":755,"y":220,"name":"伤门地刺"},{"id":"crossbow","x":793,"y":282,"name":"幡下弩手"}],
+      [{"id":"elite","x":946,"y":270,"name":"杜门虎贲"},{"id":"monk","x":981,"y":214,"name":"守钟使"}],
+      [{"id":"scout","x":1145,"y":213,"name":"休门哨"},{"id":"healer","x":1191,"y":281,"name":"休门医"}],
+      [{"id":"trap","x":1378,"y":221,"name":"开门地刺"},{"id":"guard","x":1355,"y":274,"name":"石门铁卫"},{"id":"trap","x":1419,"y":281,"name":"反口地刺"}],
+      [{"id":"monk","x":1575,"y":219,"name":"惊门执阵使"},{"id":"assassin","x":1642,"y":281,"name":"惊门暗哨"}],
+      [{"id":"duelist","x":1824,"y":217,"name":"死门剑客"},{"id":"healer","x":2013,"y":222,"name":"执阵医"},{"id":"assassin","x":1940,"y":275,"name":"封渠人"}],
+      [{"id":"cuixuan","x":2419,"y":242}]
+    ],
+    "stagecraft": [
+      {"kind":"barrage","gate":814,"x":891,"y":280,"label":"杜门钟","zone_x":958,"zone_y":220,"rx":63,"ry":20,"hazard":"seal","damage":10,"period":6.2},
+      {"kind":"ward","gate":1434,"x":1512,"y":281,"label":"惊门铃","action_label":"击铃镇阵"},
+      {"kind":"ward","gate":2078,"x":2203,"y":278,"label":"工匠渠","action_label":"引水镇阵"}
+    ],
+    "field": {"kind":"orders","calls":[
+      {"gate":69,"first_x":312,"target":"banner","text":"幡在下路，绕开地刺"},
+      {"gate":385,"first_x":519,"target":"monk","text":"景门 · 先退执阵使"},
+      {"gate":603,"first_x":755,"target":"trap","text":"伤门 · 上刺下弩"},
+      {"gate":814,"first_x":946,"target":"monk","text":"杜门 · 下沿停钟"},
+      {"gate":1005,"first_x":1145,"target":"healer","text":"休门 · 截断救援"},
+      {"gate":1210,"first_x":1378,"target":"trap","text":"前后双刺，交错换路"},
+      {"gate":1434,"first_x":1575,"target":"assassin","text":"惊门 · 留心背后"},
+      {"gate":1658,"first_x":1824,"target":"healer","text":"击退后排符水使"}
+    ]},
+    "legacy_field": {}
+  },
+  "c5m4": {
+    "style_card": "解草篓乱马蹄 · 先破换阵旗",
+    "triggers": [45,531,1020,1531,1760,1957,2417,2660],
+    "checkpoints": [75,511,1000,1511,1740,1937,2397,2640],
+    "waves": [
+      [{"id":"rider","x":431,"y":215,"name":"白马残骑"},{"id":"elite","x":308,"y":269}],
+      [{"id":"lancer","x":819,"y":283,"name":"白马旧部"},{"id":"frost","x":977,"y":217,"name":"北关旧部"},{"id":"scout","x":714,"y":225,"name":"催马哨"}],
+      [{"id":"hammer","x":1302,"y":232,"name":"巷口重甲"},{"id":"crossbow","x":1465,"y":272,"name":"敛兵场伏弩"}],
+      [{"id":"rider","x":1680,"y":217,"name":"磨坊快骑"},{"id":"rider","x":1747,"y":283,"name":"磨坊快骑"}],
+      [{"id":"lancer","x":1890,"y":279,"name":"白马旧部"},{"id":"frost","x":1941,"y":214,"name":"北关旧部"}],
+      [{"id":"elite","x":2127,"y":218},{"id":"spear","x":2189,"y":280,"name":"梁营枪卒"},{"id":"scout","x":2268,"y":246,"name":"催马哨"},{"id":"banner","x":2360,"y":222,"name":"换阵旗"}],
+      [{"id":"rider","x":2561,"y":285,"name":"白马残骑"},{"id":"scout","x":2639,"y":215,"name":"催马哨"}],
+      [{"id":"lancer","x":2797,"y":252,"name":"白马骑长"},{"id":"rider","x":2857,"y":214,"name":"白马残骑"},{"id":"rider","x":2926,"y":284,"name":"白马残骑"}]
+    ],
+    "stagecraft": [
+      {"kind":"beacon","gate":531,"x":642,"y":278,"label":"旧营铃","action_label":"鸣号召援"},
+      {"kind":"winch","gate":1531,"x":1603,"y":282,"label":"解草篓","radius":182,"action_label":"撒草缓马"},
+      {"kind":"beacon","gate":2660,"x":2727,"y":217,"label":"马六铃","action_label":"鸣号召援"}
+    ],
+    "field": {"kind":"orders","calls":[
+      {"gate":1020,"first_x":1302,"target":"crossbow","text":"巷口 · 伏弩在下沿"},
+      {"gate":1531,"first_x":1680,"target":"rider","text":"双骑 · 松篓缓马"},
+      {"gate":1957,"first_x":2127,"target":"banner","text":"先破换阵旗"},
+      {"gate":2660,"first_x":2797,"target":"lancer","text":"骑长居中 · 两翼夹击"}
+    ]},
+    "legacy_field": {}
+  },
+  "c5m5": {
+    "style_card": "钟声催阵 · 留手防反击",
+    "triggers": [95,325,560,800,1032,1390,1673,2093],
+    "checkpoints": [75,305,540,780,1012,1370,1653,2073],
+    "waves": [
+      [{"id":"elite","x":257,"y":276},{"id":"spear","x":311,"y":218,"name":"殿前枪卒"}],
+      [{"id":"duelist","x":462,"y":221,"name":"阶下剑客"},{"id":"assassin","x":542,"y":283,"name":"回廊暗卫"}],
+      [{"id":"elite","x":698,"y":281},{"id":"captain","x":776,"y":219,"name":"仪仗都伯"}],
+      [{"id":"scout","x":938,"y":219,"name":"雨廊斥候"},{"id":"archer","x":1017,"y":278,"name":"帘后弓手"}],
+      [{"id":"guard","x":1218,"y":228},{"id":"crossbow","x":1361,"y":216,"name":"阶后弩手"},{"id":"scout","x":1300,"y":285,"name":"雨廊斥候"}],
+      [{"id":"duelist","x":1524,"y":280,"name":"金阶剑客"},{"id":"duelist","x":1643,"y":218,"name":"银阶剑客"}],
+      [{"id":"duelist","x":1846,"y":224,"name":"宿卫剑客"},{"id":"guard","x":1917,"y":274},{"id":"banner","x":2042,"y":282,"name":"宿卫旗"}],
+      [{"id":"liang","x":2475,"y":252}]
+    ],
+    "stagecraft": [
+      {"kind":"winch","gate":1032,"x":1140,"y":282,"label":"落重帘","radius":235},
+      {"kind":"beacon","gate":2093,"x":2211,"y":217,"label":"值夜钟","action_label":"鸣号召援"}
+    ],
+    "field": {"kind":"orders","calls":[
+      {"gate":560,"first_x":698,"target":"captain","text":"仪仗 · 先断号令"},
+      {"gate":1390,"first_x":1524,"target":"duelist","text":"双剑 · 错开回锋"},
+      {"gate":1673,"first_x":1846,"target":"banner","text":"夺下宿卫旗"}
+    ]},
+    "legacy_field": {}
+  },
+  "c5s1": {
+    "style_card": "桥下拆局 · 追回手印",
+    "triggers": [70,520,975,1215,1451,1859],
+    "checkpoints": [75,500,955,1195,1431,1839],
+    "waves": [
+      [{"id":"bandit","x":257,"y":228,"name":"卖帖恶徒"},{"id":"scout","x":368,"y":282,"name":"收钱快手"}],
+      [{"id":"brute","x":700,"y":225,"name":"桥头恶霸"},{"id":"bandit","x":755,"y":278,"name":"敲诈恶徒"},{"id":"scout","x":835,"y":248,"name":"收钱快手"},{"id":"archer","x":905,"y":221,"name":"桥上弓手"}],
+      [{"id":"bandit","x":1133,"y":218,"name":"卖帖恶徒"},{"id":"raider","x":1194,"y":279,"name":"拖筏打手"}],
+      [{"id":"scout","x":1354,"y":282,"name":"抢牌手"},{"id":"assassin","x":1436,"y":212,"name":"藏牌客"}],
+      [{"id":"raider","x":1594,"y":281,"name":"拖筏打手"},{"id":"archer","x":1815,"y":216,"name":"桥上弓手"},{"id":"bandit","x":1710,"y":255,"name":"刻牌恶徒"}],
+      [{"id":"duelist","x":2104,"y":273,"name":"洗印客"},{"id":"assassin","x":2236,"y":219,"name":"藏牌客"},{"id":"scout","x":2350,"y":285,"name":"抢牌手"}]
+    ],
+    "stagecraft": [
+      {"kind":"beacon","gate":70,"x":180,"y":277,"label":"敲锅盆","action_label":"鸣号召援"},
+      {"kind":"winch","gate":520,"x":658,"y":284,"label":"松筏索","radius":206}
+    ],
+    "field": {"kind":"orders","calls":[
+      {"gate":520,"first_x":700,"target":"archer","text":"上路 · 桥头有弓手"},
+      {"gate":1215,"first_x":1354,"target":"assassin","text":"棚下 · 当心暗哨"},
+      {"gate":1859,"first_x":2104,"target":"duelist","text":"护住手印 · 留意回锋"}
+    ]},
+    "legacy_field": {}
+  },
+  "c5s2": {
+    "style_card": "松三处车索 · 破夹城伏弩",
+    "triggers": [117,390,626,1089,1543,1968],
+    "checkpoints": [97,370,606,1069,1523,1948],
+    "waves": [
+      [{"id":"elite","x":286,"y":271},{"id":"crossbow","x":362,"y":214,"name":"夹城弩手"}],
+      [{"id":"raider","x":528,"y":219,"name":"拖铁卒"},{"id":"scout","x":609,"y":281,"name":"收环哨"}],
+      [{"id":"spear","x":814,"y":218,"name":"梁营枪卒"},{"id":"raider","x":864,"y":275,"name":"拖铁卒"},{"id":"scout","x":950,"y":241,"name":"收环哨"},{"id":"cart","x":1030,"y":217,"name":"收铁车"}],
+      [{"id":"hammer","x":1287,"y":277,"name":"监场力士"},{"id":"cart","x":1431,"y":222,"name":"运铁车"},{"id":"trap","x":1243,"y":218,"name":"护车地刺"}],
+      [{"id":"trap","x":1706,"y":280,"name":"炉口地刺"},{"id":"elite","x":1771,"y":219},{"id":"hammer","x":1850,"y":271,"name":"监场力士"},{"id":"banner","x":1927,"y":224,"name":"催征旗"}],
+      [{"id":"guard","x":2247,"y":246,"name":"封场铁卫"},{"id":"banner","x":2391,"y":278,"name":"运甲令旗"},{"id":"cart","x":2472,"y":214,"name":"夹城军械车"}]
+    ],
+    "stagecraft": [
+      {"kind":"beacon","gate":390,"x":456,"y":284,"label":"讨酒锤","action_label":"敲砧召援"},
+      {"kind":"barrage","gate":1543,"x":1627,"y":220,"label":"停风箱","zone_x":1829,"zone_y":218,"rx":61,"ry":23,"hazard":"fire","damage":10,"period":6.8,"action_label":"关风箱灭火"}
+    ]
+  },
+  "c5s3": {
+    "style_card": "四声铃 · 守住粮船",
+    "triggers": [487,487,487,487],
+    "checkpoints": [467,467,467,467],
+    "waves": [
+      [{"id":"raider","x":243,"y":227},{"id":"guard","x":895,"y":230,"name":"粮道铁卫"},{"id":"crossbow","x":1038,"y":218,"name":"截船弩手"}],
+      [{"id":"spear","x":365,"y":279,"name":"梁营枪卒"},{"id":"scout","x":938,"y":217,"name":"踏板哨"},{"id":"captain","x":184,"y":225,"name":"岸上都伯"}],
+      [{"id":"raider","x":962,"y":274},{"id":"archer","x":172,"y":215,"name":"浅滩弓手"},{"id":"scout","x":300,"y":279,"name":"踏板哨"},{"id":"hammer","x":1149,"y":217,"name":"破船力士"}],
+      [{"id":"elite","x":986,"y":218},{"id":"raider","x":343,"y":273},{"id":"fire","x":219,"y":224,"name":"焚粮卒"},{"id":"spear","x":1100,"y":285,"name":"梁营枪卒"}]
+    ],
+    "stagecraft": [
+      {"kind":"beacon","gate":487,"x":559,"y":218,"label":"船头铃","first_x":365,"action_label":"鸣号召援"},
+      {"kind":"supplies","gate":487,"x":647,"y":284,"label":"热粟粥","first_x":962},
+      {"kind":"winch","gate":487,"x":876,"y":281,"label":"松缆桩","radius":191,"first_x":986}
+    ],
+    "field": {"kind":"orders","calls":[
+      {"gate":487,"first_x":243,"target":"crossbow","text":"一铃 · 右岸盾后有弩"},
+      {"gate":487,"first_x":365,"target":"captain","text":"二铃 · 左岸拦都伯"},
+      {"gate":487,"first_x":962,"target":"hammer","text":"三铃 · 回身护船"},
+      {"gate":487,"first_x":986,"target":"fire","text":"四铃 · 先退左岸火手"}
+    ]},
+    "legacy_field": {}
+  },
+  "c5s4": {
+    "style_card": "护鹿鸣 · 交替避刺",
+    "triggers": [96,350,612,1064,1378,1608,2046],
+    "checkpoints": [76,330,592,1044,1358,1588,2026],
+    "waves": [
+      [{"id":"trap","x":247,"y":215,"name":"阶上地刺"},{"id":"assassin","x":327,"y":268,"name":"守陵暗哨"}],
+      [{"id":"guard","x":514,"y":281,"name":"王陵守卫"},{"id":"trap","x":586,"y":266,"name":"石阶地刺"}],
+      [{"id":"trap","x":779,"y":213,"name":"灯下地刺"},{"id":"guard","x":826,"y":257,"name":"王陵守卫"},{"id":"assassin","x":914,"y":288,"name":"守陵暗哨"},{"id":"trap","x":999,"y":231,"name":"石门地刺"}],
+      [{"id":"duelist","x":1239,"y":271,"name":"夺谱客"},{"id":"trap","x":1326,"y":219,"name":"门后地刺"}],
+      [{"id":"guard","x":1521,"y":225,"name":"王陵守卫"},{"id":"assassin","x":1592,"y":277,"name":"守陵暗哨"}],
+      [{"id":"duelist","x":1777,"y":278,"name":"夺谱客"},{"id":"trap","x":1853,"y":252,"name":"书架地刺"},{"id":"scout","x":1928,"y":214,"name":"窥谱人"},{"id":"guard","x":2001,"y":280,"name":"王陵守卫"}],
+      [{"id":"assassin","x":2334,"y":226,"name":"守陵暗哨"},{"id":"guard","x":2446,"y":274,"name":"王陵守卫"},{"id":"trap","x":2511,"y":213,"name":"空碑地刺"}]
+    ],
+    "stagecraft": [
+      {"kind":"winch","gate":612,"x":707,"y":282,"label":"落石闩","radius":205},
+      {"kind":"supplies","gate":2046,"x":2247,"y":276,"label":"缠臂布","action_label":"为鹿鸣裹伤"},
+      {"kind":"barrage","gate":1608,"x":1701,"y":218,"label":"移谱案","zone_x":1863,"zone_y":282,"rx":71,"ry":20,"hazard":"seal","damage":10,"period":6.3,"action_label":"断地宫禁印"}
+    ],
+    "field": {"kind":"orders","calls":[
+      {"gate":96,"first_x":247,"target":"trap","text":"沿下路 · 陪鹿鸣下阶"},
+      {"gate":350,"first_x":514,"target":"trap","text":"换上路 · 绕过阶刺"},
+      {"gate":612,"first_x":779,"target":"assassin","text":"暗哨伏在下方"},
+      {"gate":2046,"first_x":2334,"target":"trap","text":"空白碑 · 脚下有刺"}
+    ]},
+    "legacy_field": {}
+  }
+}

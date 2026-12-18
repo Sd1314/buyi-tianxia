@@ -1,0 +1,545 @@
+{
+  "c6m1": {
+    "style_card": "守门拦两翼。借闸破阵，补门板。",
+    "waves": [
+      [
+        {"id": "elite", "x": 1055, "y": 274},
+        {"id": "spear", "x": 336, "y": 218, "name": "梁氏枪卒"},
+        {"id": "crossbow", "x": 1196, "y": 219}
+      ],
+      [
+        {"id": "shield", "x": 952, "y": 216, "name": "假传令盾役"},
+        {"id": "archer", "x": 1098, "y": 222, "name": "城头伏弓"},
+        {"id": "scout", "x": 307, "y": 280, "name": "摸门游哨"}
+      ],
+      [
+        {"id": "spear", "x": 388, "y": 283, "name": "梁氏枪卒"},
+        {"id": "captain", "x": 1063, "y": 223},
+        {"id": "assassin", "x": 249, "y": 217}
+      ],
+      [
+        {"id": "hammer", "x": 971, "y": 266},
+        {"id": "rider", "x": 265, "y": 217, "name": "梁氏残骑"},
+        {"id": "assassin", "x": 1052, "y": 215}
+      ],
+      [
+        {"id": "banner", "x": 987, "y": 276, "name": "东城招骑旗"},
+        {"id": "rider", "x": 232, "y": 227, "name": "梁氏残骑"},
+        {"id": "spear", "x": 378, "y": 278, "name": "梁氏枪卒"},
+        {"id": "rider", "x": 1215, "y": 217, "name": "梁氏残骑"}
+      ],
+      [
+        {"id": "fire", "x": 271, "y": 280, "name": "烧门兵"},
+        {"id": "scout", "x": 421, "y": 218, "name": "断水游哨"},
+        {"id": "lancer", "x": 1019, "y": 221, "name": "梁氏亲卫"}
+      ],
+      [
+        {"id": "guard", "x": 1088, "y": 276, "name": "叛军铁卫"},
+        {"id": "elite", "x": 330, "y": 221},
+        {"id": "crossbow", "x": 193, "y": 285},
+        {"id": "duelist", "x": 1213, "y": 213}
+      ]
+    ],
+    "triggers": [524, 524, 524, 524, 524, 524, 524],
+    "checkpoints": [504, 504, 504, 504, 504, 504, 504],
+    "stagecraft": [
+      {"kind": "supplies", "gate": 524, "x": 588, "y": 282, "label": "街坊门板", "first_x": 271},
+      {"kind": "winch", "gate": 524, "x": 482, "y": 219, "label": "落闸绳", "radius": 242, "first_x": 987}
+    ],
+    "field": {
+      "kind": "orders",
+      "calls": [
+        {"gate": 524, "first_x": 987, "target": "banner", "text": "避两路快骑，截断右侧号令"},
+        {"gate": 524, "first_x": 952, "target": "archer", "text": "盾后有弓，换线绕到背后"},
+        {"gate": 524, "first_x": 271, "target": "fire", "text": "先拦左边烧门的"},
+        {"gate": 524, "first_x": 1088, "target": "crossbow", "text": "左下有弩，避过连射再靠近"}
+      ]
+    }
+  },
+  "c6m2": {
+    "style_card": "花鱼灯引路。桥上避火，桥下护人。",
+    "waves": [
+      [
+        {"id": "assassin", "x": 316, "y": 219},
+        {"id": "scout", "x": 420, "y": 281}
+      ],
+      [
+        {"id": "guard", "x": 712, "y": 216, "name": "叛军铁卫"},
+        {"id": "fire", "x": 861, "y": 220, "name": "内街纵火者"},
+        {"id": "raider", "x": 778, "y": 279},
+        {"id": "assassin", "x": 936, "y": 263}
+      ],
+      [
+        {"id": "fire", "x": 1442, "y": 219, "name": "内街纵火者"},
+        {"id": "duelist", "x": 1286, "y": 270}
+      ],
+      [
+        {"id": "elite", "x": 1745, "y": 218},
+        {"id": "crossbow", "x": 1924, "y": 276}
+      ],
+      [
+        {"id": "spear", "x": 2165, "y": 279, "name": "梁氏枪卒"},
+        {"id": "scout", "x": 2249, "y": 214},
+        {"id": "spear", "x": 2332, "y": 253, "name": "梁氏枪卒"}
+      ],
+      [
+        {"id": "guard", "x": 2606, "y": 275, "name": "叛军铁卫"},
+        {"id": "assassin", "x": 2671, "y": 218}
+      ],
+      [
+        {"id": "scout", "x": 3091, "y": 274, "name": "断后游哨"},
+        {"id": "monk", "x": 3200, "y": 221, "name": "禁街执幡人"},
+        {"id": "assassin", "x": 3278, "y": 274, "name": "掐灯客"}
+      ],
+      [
+        {"id": "fire", "x": 3770, "y": 219, "name": "挑火者"},
+        {"id": "shield", "x": 3631, "y": 226, "name": "封街盾役"},
+        {"id": "raider", "x": 3551, "y": 282, "name": "截路悍卒"}
+      ]
+    ],
+    "triggers": [74, 539, 1003, 1506, 1994, 2410, 2886, 3384],
+    "checkpoints": [75, 519, 983, 1486, 1974, 2390, 2866, 3364],
+    "stagecraft": [
+      {
+        "kind": "barrage",
+        "gate": 1994,
+        "x": 2184,
+        "y": 217,
+        "label": "引路灯闸",
+        "zone_x": 2160,
+        "zone_y": 276,
+        "rx": 88,
+        "ry": 17,
+        "hazard": "fire",
+        "damage": 9,
+        "period": 6.4,
+        "warning": "灯油将落 · 上路关闸",
+        "action_label": "关灯闸"
+      },
+      {"kind": "supplies", "gate": 1506, "x": 1738, "y": 281, "label": "药布篮"},
+      {"kind": "ward", "gate": 2886, "x": 3178, "y": 278, "label": "花鱼灯"}
+    ],
+    "field": {
+      "kind": "bamboo",
+      "gate": 1003,
+      "split": 244,
+      "length": 104,
+      "shade_text": "石桥小路 · 避开纵火者",
+      "road_text": "布棚遮火 · 街坊受护四秒"
+    },
+    "width": 4048,
+    "exit": 3972,
+    "props": [
+      {"kind": "lantern", "x": 80, "y": 202, "label": "巷灯"},
+      {"kind": "hearth", "x": 344, "y": 202, "label": "倒灶"},
+      {"kind": "hearth", "x": 644, "y": 202, "label": "打翻的炉子", "flow": true},
+      {"kind": "lantern", "x": 865, "y": 202, "label": "花鱼灯", "flow": true},
+      {"kind": "rack", "x": 1078, "y": 202, "label": "临街晒架"},
+      {"kind": "stone", "x": 1291, "y": 202, "label": "石桥"},
+      {"kind": "chest", "x": 1491, "y": 283, "label": "搪烟的布巾", "note": "人群从你身边挤过，每个孩子都系着一角红布。可娘明明只有两只手。"},
+      {"kind": "cart", "x": 1585, "y": 202, "label": "空屋车"},
+      {"kind": "tent", "x": 1937, "y": 202, "label": "避难棚"},
+      {"kind": "rack", "x": 2081, "y": 202, "label": "系布竹竿", "flow": true},
+      {"kind": "tent", "x": 2290, "y": 202, "label": "引路棚", "flow": true},
+      {"kind": "lantern", "x": 2627, "y": 202, "label": "平安灯"},
+      {"kind": "lantern", "x": 2828, "y": 202, "label": "第二盏花鱼灯"},
+      {"kind": "tent", "x": 3047, "y": 202, "label": "临时粥棚"},
+      {"kind": "rack", "x": 3296, "y": 202, "label": "红布索"},
+      {"kind": "hearth", "x": 3501, "y": 202, "label": "暗灶"},
+      {"kind": "lantern", "x": 3735, "y": 202, "label": "半尾鱼"},
+      {"kind": "lantern", "x": 3910, "y": 202, "label": "半尾鱼"}
+    ]
+  },
+  "c6m3": {
+    "style_card": "追印筒。沿路放闸，最后截住领骑。",
+    "waves": [
+      [
+        {"id": "rider", "x": 431, "y": 228, "name": "梁氏残骑"},
+        {"id": "guard", "x": 348, "y": 278, "name": "叛军铁卫"}
+      ],
+      [
+        {"id": "spear", "x": 683, "y": 275, "name": "梁氏枪卒"},
+        {"id": "rider", "x": 795, "y": 219, "name": "梁氏残骑"},
+        {"id": "rider", "x": 898, "y": 261, "name": "梁氏残骑"}
+      ],
+      [
+        {"id": "elite", "x": 1244, "y": 215},
+        {"id": "banner", "x": 1435, "y": 271},
+        {"id": "crossbow", "x": 1375, "y": 225}
+      ],
+      [
+        {"id": "assassin", "x": 1783, "y": 278},
+        {"id": "trap", "x": 1878, "y": 217}
+      ],
+      [
+        {"id": "guard", "x": 2150, "y": 222, "name": "叛军铁卫"},
+        {"id": "trap", "x": 2255, "y": 278, "name": "御道绊阵"},
+        {"id": "rider", "x": 2298, "y": 248, "name": "梁氏残骑"},
+        {"id": "captain", "x": 2376, "y": 276}
+      ],
+      [
+        {"id": "duelist", "x": 2698, "y": 244},
+        {"id": "elite", "x": 2726, "y": 282},
+        {"id": "guard", "x": 2616, "y": 215, "name": "叛军铁卫"}
+      ],
+      [
+        {"id": "raider", "x": 3105, "y": 272, "name": "钩缰卒"},
+        {"id": "monk", "x": 3222, "y": 213, "name": "传印使"},
+        {"id": "scout", "x": 3294, "y": 279, "name": "护印哨"}
+      ],
+      [
+        {"id": "archer", "x": 3778, "y": 272, "name": "末驿伏弓"},
+        {"id": "shield", "x": 3623, "y": 280, "name": "末驿盾役"},
+        {"id": "scout", "x": 3575, "y": 227, "name": "换马卒"}
+      ],
+      [
+        {"id": "rider", "x": 4256, "y": 246, "name": "护筒领骑"},
+        {"id": "scout", "x": 4038, "y": 218, "name": "空鞍哨"},
+        {"id": "spear", "x": 4122, "y": 281, "name": "拦街枪卒"}
+      ]
+    ],
+    "triggers": [61, 508, 955, 1482, 1963, 2431, 2908, 3392, 3870],
+    "checkpoints": [75, 488, 935, 1462, 1943, 2411, 2888, 3372, 3850],
+    "stagecraft": [
+      {"kind": "winch", "gate": 955, "x": 1221, "y": 221, "label": "拦马索", "radius": 235},
+      {"kind": "beacon", "gate": 2431, "x": 2721, "y": 277, "label": "传更鼓"},
+      {
+        "kind": "barrage",
+        "gate": 3392,
+        "x": 3500,
+        "y": 217,
+        "label": "断驿闸",
+        "zone_x": 3620,
+        "zone_y": 275,
+        "rx": 97,
+        "ry": 18,
+        "hazard": "seal",
+        "damage": 10,
+        "period": 6.0,
+        "warning": "下路有阵 · 上路停鼓",
+        "action_label": "停驿鼓"
+      }
+    ],
+    "field": {
+      "kind": "orders",
+      "calls": [
+        {"gate": 955, "first_x": 1244, "target": "banner", "text": "后排有令旗，别被拖住"},
+        {"gate": 1963, "first_x": 2150, "target": "trap", "text": "下路有地刺，从上路抢过"},
+        {"gate": 2908, "first_x": 3105, "target": "monk", "text": "花鱼灯下，先破执幡人"},
+        {"gate": 3392, "first_x": 3778, "target": "archer", "text": "离开下路，绕盾找伏弓"},
+        {"gate": 3870, "first_x": 4256, "target": "rider", "text": "追上领骑，其余自散"}
+      ]
+    },
+    "width": 4450,
+    "exit": 4374,
+    "props": [
+      {"kind": "stone", "x": 90, "y": 202, "label": "长街界"},
+      {"kind": "signal", "x": 404, "y": 202, "label": "断旗"},
+      {"kind": "rack", "x": 602, "y": 202, "label": "第一换马桩", "flow": true},
+      {"kind": "cart", "x": 818, "y": 202, "label": "空鞍车", "flow": true},
+      {"kind": "bell", "x": 1093, "y": 202, "label": "警钟"},
+      {"kind": "lantern", "x": 1367, "y": 202, "label": "灯柱"},
+      {"kind": "rack", "x": 1597, "y": 202, "label": "内城木栅"},
+      {"kind": "chest", "x": 1678, "y": 280, "label": "空竹筒", "note": "城头等着的那道王命，压根就没有写。有人把空筒一路传了过来。"},
+      {"kind": "hearth", "x": 1853, "y": 202, "label": "烽盆"},
+      {"kind": "signal", "x": 2058, "y": 202, "label": "接应旗", "flow": true},
+      {"kind": "rack", "x": 2293, "y": 202, "label": "第二换马桩", "flow": true},
+      {"kind": "cart", "x": 2592, "y": 202, "label": "御车"},
+      {"kind": "stone", "x": 2869, "y": 202, "label": "宫门外坊"},
+      {"kind": "lantern", "x": 3060, "y": 202, "label": "花鱼灯下"},
+      {"kind": "rack", "x": 3265, "y": 202, "label": "第三换马桩"},
+      {"kind": "stone", "x": 3388, "y": 202, "label": "末驿"},
+      {"kind": "signal", "x": 3615, "y": 202, "label": "假命旌"},
+      {"kind": "cart", "x": 3922, "y": 202, "label": "翻倒的驿车"},
+      {"kind": "rack", "x": 4120, "y": 202, "label": "断缰桩"},
+      {"kind": "stone", "x": 4341, "y": 202, "label": "宫墙根"}
+    ],
+    "limit": 106
+  },
+  "c6m4": {
+    "style_card": "半血震地。退开再借花鱼灯破阵。",
+    "waves": [
+      [
+        {"id": "guard", "x": 394, "y": 271, "name": "叛军铁卫"},
+        {"id": "elite", "x": 452, "y": 219}
+      ],
+      [
+        {"id": "duelist", "x": 936, "y": 220},
+        {"id": "hammer", "x": 1046, "y": 277},
+        {"id": "crossbow", "x": 1145, "y": 223}
+      ],
+      [
+        {"id": "elite", "x": 1516, "y": 274},
+        {"id": "spear", "x": 1577, "y": 217, "name": "梁氏枪卒"},
+        {"id": "assassin", "x": 1654, "y": 254},
+        {"id": "banner", "x": 1740, "y": 279}
+      ],
+      [
+        {"id": "guard", "x": 1990, "y": 220, "name": "叛军铁卫"},
+        {"id": "duelist", "x": 2071, "y": 281},
+        {"id": "elite", "x": 2178, "y": 247}
+      ],
+      [
+        {"id": "monk", "x": 2608, "y": 219, "name": "守阶执幡人"},
+        {"id": "scout", "x": 2499, "y": 273, "name": "灯下哨"},
+        {"id": "assassin", "x": 2659, "y": 269, "name": "掐灯客"}
+      ],
+      [
+        {"id": "rider", "x": 3098, "y": 277, "name": "御道残骑"},
+        {"id": "duelist", "x": 2982, "y": 220, "name": "御前游剑士"},
+        {"id": "scout", "x": 2931, "y": 282, "name": "掌缰校卒"}
+      ],
+      [
+        {"id": "lancer", "x": 3541, "y": 219, "name": "梁氏亲卫"},
+        {"id": "healer", "x": 3626, "y": 280, "name": "随军医官"},
+        {"id": "elite", "x": 3457, "y": 274, "name": "宫门虎贲"}
+      ],
+      [
+        {"id": "final", "x": 4083, "y": 248}
+      ]
+    ],
+    "triggers": [89, 656, 1338, 1814, 2266, 2741, 3228, 3720],
+    "checkpoints": [75, 636, 1318, 1794, 2246, 2721, 3208, 3700],
+    "stagecraft": [
+      {
+        "kind": "barrage",
+        "gate": 1338,
+        "x": 1534,
+        "y": 219,
+        "label": "断旗机",
+        "zone_x": 1594,
+        "zone_y": 279,
+        "rx": 82,
+        "ry": 18,
+        "hazard": "quake",
+        "damage": 11,
+        "period": 6.2,
+        "warning": "阶石松动 · 上路断机",
+        "action_label": "断旗机"
+      },
+      {"kind": "beacon", "gate": 3720, "x": 3815, "y": 282, "label": "传更鼓"},
+      {"kind": "ward", "gate": 3720, "x": 4022, "y": 219, "label": "花鱼灯", "radius": 252}
+    ],
+    "field": {
+      "kind": "orders",
+      "calls": [
+        {"gate": 1338, "first_x": 1516, "target": "banner", "text": "破最后一道令旗"},
+        {"gate": 2266, "first_x": 2608, "target": "assassin", "text": "灯下有影，见落点再闪"},
+        {"gate": 2741, "first_x": 3098, "target": "rider", "text": "错开马道，待骑兵落空"},
+        {"gate": 3228, "first_x": 3541, "target": "healer", "text": "先断下路药援"}
+      ]
+    },
+    "width": 4400,
+    "exit": 4324,
+    "props": [
+      {"kind": "stone", "x": 111, "y": 202, "label": "问名石"},
+      {"kind": "signal", "x": 407, "y": 202, "label": "王纛"},
+      {"kind": "lantern", "x": 691, "y": 202, "label": "将熄的灯"},
+      {"kind": "bell", "x": 933, "y": 202, "label": "寅时钟"},
+      {"kind": "signal", "x": 1423, "y": 202, "label": "最后一道令旗", "flow": true},
+      {"kind": "rack", "x": 1651, "y": 202, "label": "倒戈架", "flow": true},
+      {"kind": "lantern", "x": 1907, "y": 202, "label": "阶下灯", "flow": true},
+      {"kind": "stone", "x": 2102, "y": 202, "label": "落雨长阶", "flow": true},
+      {"kind": "chest", "x": 2201, "y": 283, "label": "柳溪的一粒米", "note": "指头捻开衣襟里的布袋，竟还有一粒。长路走到这里，也没舍得吃。"},
+      {"kind": "altar", "x": 2292, "y": 202, "label": "无人祭案"},
+      {"kind": "hearth", "x": 2442, "y": 202, "label": "余烬"},
+      {"kind": "lantern", "x": 2651, "y": 202, "label": "未熄的鱼灯"},
+      {"kind": "stone", "x": 2868, "y": 202, "label": "宫门甬道"},
+      {"kind": "signal", "x": 2963, "y": 202, "label": "断旗杆"},
+      {"kind": "rack", "x": 3188, "y": 202, "label": "空鞍架"},
+      {"kind": "bell", "x": 3415, "y": 202, "label": "一长三短"},
+      {"kind": "stone", "x": 3646, "y": 202, "label": "脱履处"},
+      {"kind": "hearth", "x": 4190, "y": 202, "label": "最后的灯火"},
+      {"kind": "stone", "x": 4300, "y": 202, "label": "宫门"}
+    ]
+  },
+  "c6s1": {
+    "style_card": "扑棚火。最后一盏灯下当心油车。",
+    "waves": [
+      [
+        {"id": "fire", "x": 409, "y": 276, "name": "夜市纵火者"},
+        {"id": "assassin", "x": 316, "y": 214}
+      ],
+      [
+        {"id": "brute", "x": 759, "y": 279, "name": "乱军力士"},
+        {"id": "scout", "x": 830, "y": 213},
+        {"id": "assassin", "x": 919, "y": 255}
+      ],
+      [
+        {"id": "scout", "x": 1230, "y": 275},
+        {"id": "fire", "x": 1394, "y": 223, "name": "夜市纵火者"},
+        {"id": "fire", "x": 1465, "y": 279, "name": "夜市纵火者"}
+      ],
+      [
+        {"id": "guard", "x": 1712, "y": 225, "name": "叛军铁卫"},
+        {"id": "fire", "x": 1823, "y": 216, "name": "夜市纵火者"},
+        {"id": "scout", "x": 1774, "y": 279},
+        {"id": "fire", "x": 1924, "y": 276, "name": "夜市纵火者"}
+      ],
+      [
+        {"id": "duelist", "x": 2255, "y": 216},
+        {"id": "fire", "x": 2425, "y": 278, "name": "夜市纵火者"},
+        {"id": "elite", "x": 2347, "y": 244}
+      ],
+      [
+        {"id": "cart", "x": 2850, "y": 222, "name": "火油车"},
+        {"id": "fire", "x": 2864, "y": 277, "name": "看炉贼"},
+        {"id": "scout", "x": 2648, "y": 273, "name": "搅摊游哨"}
+      ]
+    ],
+    "triggers": [45, 569, 1000, 1530, 1980, 2466],
+    "checkpoints": [75, 549, 980, 1510, 1960, 2446],
+    "stagecraft": [
+      {
+        "kind": "barrage",
+        "gate": 1000,
+        "x": 1187,
+        "y": 278,
+        "label": "茶水桶",
+        "zone_x": 1274,
+        "zone_y": 222,
+        "rx": 89,
+        "ry": 20,
+        "hazard": "fire",
+        "damage": 8,
+        "period": 5.6,
+        "warning": "火星落棚 · 下路泼水",
+        "action_label": "茶水灭火"
+      },
+      {"kind": "ward", "gate": 2466, "x": 2490, "y": 224, "label": "门神糖人", "radius": 251}
+    ],
+    "width": 3110,
+    "exit": 3034,
+    "props": [
+      {"kind": "lantern", "x": 84, "y": 202, "label": "灯市口"},
+      {"kind": "rack", "x": 386, "y": 202, "label": "花灯架"},
+      {"kind": "cart", "x": 663, "y": 202, "label": "茶水车", "flow": true},
+      {"kind": "lantern", "x": 879, "y": 202, "label": "走马灯", "flow": true},
+      {"kind": "hearth", "x": 1070, "y": 202, "label": "汤饼摊"},
+      {"kind": "cart", "x": 1355, "y": 202, "label": "糖人车"},
+      {"kind": "chest", "x": 1471, "y": 212, "label": "一串糖人", "note": "小贩捏了个戴高冠的人，糖化了，高冠先塌。旁边的孩子笑得直打跌。"},
+      {"kind": "rack", "x": 1615, "y": 202, "label": "烧坏的棚架", "flow": true},
+      {"kind": "hearth", "x": 1835, "y": 202, "label": "熄了的糖炉", "flow": true},
+      {"kind": "crate", "x": 2045, "y": 202, "label": "空摊箱"},
+      {"kind": "tent", "x": 2374, "y": 202, "label": "市棚"},
+      {"kind": "lantern", "x": 2612, "y": 202, "label": "尾灯"},
+      {"kind": "hearth", "x": 2772, "y": 202, "label": "凉透的糖锅"},
+      {"kind": "lantern", "x": 2990, "y": 202, "label": "门神灯"}
+    ],
+    "field": {
+      "kind": "orders",
+      "calls": [
+        {"gate": 1000, "first_x": 1230, "target": "fire", "text": "两头有火，先清近身的"},
+        {"gate": 2466, "first_x": 2850, "target": "cart", "text": "车弦拉满，换线抢背后"}
+      ]
+    }
+  },
+  "c6s2": {
+    "style_card": "带碗热饭。到断桥，借渔灯封绊索。",
+    "waves": [
+      [
+        {"id": "raider", "x": 309, "y": 272},
+        {"id": "archer", "x": 537, "y": 221, "name": "江上弓手"}
+      ],
+      [
+        {"id": "scout", "x": 755, "y": 272},
+        {"id": "raider", "x": 834, "y": 211},
+        {"id": "archer", "x": 944, "y": 280, "name": "江上弓手"}
+      ],
+      [
+        {"id": "spear", "x": 1304, "y": 216, "name": "梁氏枪卒"},
+        {"id": "rider", "x": 1450, "y": 275, "name": "梁氏残骑"}
+      ],
+      [
+        {"id": "raider", "x": 1692, "y": 267},
+        {"id": "brute", "x": 1744, "y": 219, "name": "乱军力士"},
+        {"id": "scout", "x": 1822, "y": 287},
+        {"id": "archer", "x": 1917, "y": 226, "name": "江上弓手"}
+      ],
+      [
+        {"id": "assassin", "x": 2227, "y": 271},
+        {"id": "raider", "x": 2382, "y": 218},
+        {"id": "crossbow", "x": 2358, "y": 277}
+      ],
+      [
+        {"id": "trap", "x": 2679, "y": 219, "name": "断桥索"},
+        {"id": "raider", "x": 2807, "y": 281, "name": "劫船悍卒"},
+        {"id": "scout", "x": 2854, "y": 223, "name": "苇中游哨"}
+      ]
+    ],
+    "triggers": [65, 587, 1023, 1516, 1982, 2484],
+    "checkpoints": [75, 567, 1003, 1496, 1962, 2464],
+    "stagecraft": [
+      {"kind": "ward", "gate": 2484, "x": 2696, "y": 278, "label": "苇塘渔灯"},
+      {"kind": "supplies", "gate": 1982, "x": 2168, "y": 283, "label": "热饭篓"}
+    ],
+    "width": 3200,
+    "exit": 3124,
+    "props": [
+      {"kind": "stone", "x": 112, "y": 202, "label": "南郊界"},
+      {"kind": "boat", "x": 340, "y": 202, "label": "苇塘舟"},
+      {"kind": "boat", "x": 676, "y": 202, "label": "芦边小艇", "flow": true},
+      {"kind": "rack", "x": 889, "y": 202, "label": "晒网桩", "flow": true},
+      {"kind": "tent", "x": 1091, "y": 202, "label": "歇脚棚"},
+      {"kind": "rack", "x": 1302, "y": 202, "label": "渔架"},
+      {"kind": "chest", "x": 1374, "y": 281, "label": "饭票的背面", "note": "有人画了张歪歪扭扭的家乡图，没画山河，只画了门口那口井。"},
+      {"kind": "stone", "x": 1611, "y": 202, "label": "望乡坂", "flow": true},
+      {"kind": "cart", "x": 1837, "y": 202, "label": "苇席车", "flow": true},
+      {"kind": "hearth", "x": 2051, "y": 202, "label": "饭灶"},
+      {"kind": "cart", "x": 2314, "y": 202, "label": "返乡车"},
+      {"kind": "stone", "x": 2590, "y": 202, "label": "柳溪方向"},
+      {"kind": "boat", "x": 2814, "y": 202, "label": "渔人船"},
+      {"kind": "stone", "x": 3040, "y": 202, "label": "井沿石"}
+    ],
+    "field": {
+      "kind": "orders",
+      "calls": [
+        {"gate": 1023, "first_x": 1304, "target": "rider", "text": "下路来骑，护住返乡车"},
+        {"gate": 2484, "first_x": 2679, "target": "trap", "text": "低走绕开绊索"}
+      ]
+    }
+  },
+  "c6s3": {
+    "style_card": "树下摇铃。等贼人聚拢再放晒架。",
+    "waves": [
+      [
+        {"id": "raider", "x": 760, "y": 214},
+        {"id": "scout", "x": 190, "y": 271},
+        {"id": "wolf", "x": 831, "y": 275}
+      ],
+      [
+        {"id": "bandit", "x": 248, "y": 219, "name": "劫粮乱兵"},
+        {"id": "wolf", "x": 862, "y": 279},
+        {"id": "archer", "x": 990, "y": 226, "name": "江上弓手"}
+      ],
+      [
+        {"id": "fire", "x": 157, "y": 218, "name": "偷火贼"},
+        {"id": "bandit", "x": 318, "y": 271, "name": "偷粮贼"},
+        {"id": "scout", "x": 868, "y": 222, "name": "望风的"}
+      ],
+      [
+        {"id": "raider", "x": 270, "y": 278},
+        {"id": "brute", "x": 848, "y": 217, "name": "乱军力士"},
+        {"id": "scout", "x": 151, "y": 228}
+      ],
+      [
+        {"id": "brute", "x": 799, "y": 269, "name": "乱军力士"},
+        {"id": "fire", "x": 941, "y": 281, "name": "纵火乱兵"},
+        {"id": "duelist", "x": 213, "y": 214}
+      ]
+    ],
+    "triggers": [401, 401, 401, 401, 401],
+    "checkpoints": [381, 381, 381, 381, 381],
+    "stagecraft": [
+      {"kind": "beacon", "gate": 401, "x": 218, "y": 276, "label": "槐下铃铛", "first_x": 157},
+      {"kind": "winch", "gate": 401, "x": 464, "y": 277, "label": "晒架缆", "radius": 248, "first_x": 799}
+    ],
+    "field": {
+      "kind": "orders",
+      "calls": [
+        {"gate": 401, "first_x": 157, "target": "fire", "text": "左上有人偷火"},
+        {"gate": 401, "first_x": 799, "target": "fire", "text": "右下护着纵火的，绕过去"}
+      ]
+    }
+  }
+}

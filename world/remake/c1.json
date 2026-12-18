@@ -1,0 +1,229 @@
+{
+  "c1m1": {
+    "width": 3600,
+    "exit": 3524,
+    "style_card": "借落石砸追兵，循红布下坡停石闸",
+    "triggers": [100,512,959,1402,1780,2160,2558,2910,3255],
+    "checkpoints": [80,492,939,1382,1760,2140,2538,2890,3235],
+    "waves": [
+      [{"id":"wolf","x":308,"y":226},{"id":"scout","x":408,"y":276}],
+      [{"id":"brute","x":686,"y":238},{"id":"bandit","x":758,"y":284},{"id":"fire","x":838,"y":226}],
+      [{"id":"brute","x":1143,"y":274},{"id":"bandit","x":1211,"y":236},{"id":"scout","x":1263,"y":289},{"id":"archer","x":1318,"y":216}],
+      [{"id":"wolf","x":1564,"y":286},{"id":"wolf","x":1635,"y":219},{"id":"scout","x":1729,"y":266,"name":"缀后哨"}],
+      [{"id":"shield","x":1942,"y":222,"name":"黑风藤牌手"},{"id":"bandit","x":2006,"y":273},{"id":"archer","x":2088,"y":225}],
+      [{"id":"brute","x":2336,"y":229},{"id":"raider","x":2445,"y":274,"name":"拖绳脚夫"},{"id":"bandit","x":2508,"y":213}],
+      [{"id":"wolf","x":2716,"y":281},{"id":"wolf","x":2761,"y":223},{"id":"wolf","x":2822,"y":287},{"id":"scout","x":2876,"y":230,"name":"驱狼哨"}],
+      [{"id":"shield","x":3068,"y":282,"name":"黑风藤牌手"},{"id":"archer","x":3196,"y":280},{"id":"scout","x":3155,"y":214}],
+      [{"id":"brute","x":3395,"y":229,"name":"庙门力士"},{"id":"bandit","x":3448,"y":283},{"id":"scout","x":3479,"y":214},{"id":"banner","x":3511,"y":263,"name":"守庙旗"}]
+    ],
+    "props": [
+      {"kind":"stone","x":129,"y":202,"label":"第一盘"},
+      {"kind":"rack","x":320,"y":202,"label":"捕兽架"},
+      {"kind":"stone","x":541,"y":202,"label":"第三盘"},
+      {"kind":"chest","x":617,"y":211,"label":"脚夫草鞋","note":"左鞋底扎了十八个结。真有个傻子，走一盘，就数一盘。"},
+      {"kind":"tent","x":796,"y":202,"label":"歇脚亭"},
+      {"kind":"rack","x":995,"y":202,"label":"驮架"},
+      {"kind":"stone","x":1208,"y":202,"label":"双石坳"},
+      {"kind":"signal","x":1421,"y":202,"label":"第九盘"},
+      {"kind":"crate","x":1612,"y":202,"label":"驿篓"},
+      {"kind":"stone","x":1880,"y":202,"label":"碎石岔"},
+      {"kind":"signal","x":2029,"y":202,"label":"红布结"},
+      {"kind":"rack","x":2225,"y":202,"label":"拖山索"},
+      {"kind":"stone","x":2450,"y":202,"label":"第十五盘"},
+      {"kind":"tent","x":2615,"y":202,"label":"狼棚"},
+      {"kind":"stone","x":2832,"y":202,"label":"十八盘尽"},
+      {"kind":"rack","x":3014,"y":202,"label":"松木栈"},
+      {"kind":"lantern","x":3200,"y":202,"label":"庙前灯"},
+      {"kind":"altar","x":3461,"y":202,"label":"破庙"}
+    ],
+    "stagecraft": [
+      {"kind":"beacon","gate":1402,"x":1660,"y":215,"label":"红布引路","action_label":"扬布招援"},
+      {"kind":"barrage","gate":1780,"x":1969,"y":290,"label":"落石闸","action_label":"拦下落石","zone_x":1920,"zone_y":225,"rx":72,"ry":22,"hazard":"quake","damage":9,"period":5.6,"warning":"山石滑落 · 靠下关闸"},
+      {"kind":"winch","gate":2910,"x":3066,"y":218,"label":"松木栈索","action_label":"拉索震阵","radius":206}
+    ]
+  },
+  "c1m2": {
+    "width": 3580,
+    "exit": 3504,
+    "style_card": "上路避火，下路护担；亏血可取草药",
+    "triggers": [65,515,932,1280,1652,2040,2384,2780,3142],
+    "checkpoints": [75,495,912,1260,1632,2020,2364,2760,3122],
+    "waves": [
+      [{"id":"shield","x":244,"y":246,"name":"黑风藤牌手"},{"id":"bandit","x":332,"y":211},{"id":"scout","x":310,"y":287}],
+      [{"id":"fire","x":802,"y":282},{"id":"wolf","x":729,"y":240}],
+      [{"id":"shield","x":1090,"y":228,"name":"黑风藤牌手"},{"id":"bandit","x":1190,"y":262},{"id":"scout","x":1164,"y":287},{"id":"archer","x":1242,"y":219}],
+      [{"id":"wolf","x":1428,"y":221},{"id":"scout","x":1492,"y":260,"name":"截担游哨"},{"id":"wolf","x":1584,"y":281}],
+      [{"id":"raider","x":1820,"y":273,"name":"夺粮钩手"},{"id":"bandit","x":1899,"y":219},{"id":"archer","x":1986,"y":227}],
+      [{"id":"brute","x":2197,"y":283},{"id":"shield","x":2260,"y":271,"name":"黑风藤牌手"},{"id":"scout","x":2328,"y":214}],
+      [{"id":"scout","x":2550,"y":219},{"id":"wolf","x":2635,"y":279},{"id":"scout","x":2694,"y":246}],
+      [{"id":"trap","x":2972,"y":217,"name":"拦路竹夹"},{"id":"fire","x":3043,"y":276},{"id":"bandit","x":3091,"y":220}],
+      [{"id":"brute","x":3314,"y":244,"name":"断后力士"},{"id":"archer","x":3469,"y":236},{"id":"bandit","x":3383,"y":286},{"id":"scout","x":3506,"y":211}]
+    ],
+    "props": [
+      {"kind":"rack","x":118,"y":202,"label":"断绳桩"},
+      {"kind":"tent","x":343,"y":202,"label":"临时关棚"},
+      {"kind":"stone","x":590,"y":202,"label":"上坡竹影"},
+      {"kind":"hearth","x":838,"y":202,"label":"棚下冷灶"},
+      {"kind":"chest","x":923,"y":282,"label":"打结的竹篾","note":"每个结记一个被绑来的人。最小的结，是刚学会喊人的小幺。"},
+      {"kind":"crate","x":1215,"y":202,"label":"空米筐"},
+      {"kind":"rack","x":1377,"y":202,"label":"第一担"},
+      {"kind":"signal","x":1618,"y":202,"label":"断竹为号"},
+      {"kind":"stone","x":1842,"y":202,"label":"背阴坡"},
+      {"kind":"tent","x":2010,"y":202,"label":"歇肩棚"},
+      {"kind":"rack","x":2277,"y":202,"label":"竹排"},
+      {"kind":"crate","x":2535,"y":202,"label":"第十二担"},
+      {"kind":"hearth","x":2728,"y":202,"label":"炭筒"},
+      {"kind":"lantern","x":2994,"y":202,"label":"旧竹灯"},
+      {"kind":"signal","x":3200,"y":202,"label":"庙前布条"},
+      {"kind":"lantern","x":3450,"y":202,"label":"归路"}
+    ],
+    "stagecraft": [
+      {"kind":"supplies","gate":1280,"x":1445,"y":287,"label":"扁担药篓","action_label":"给伤者敷药"},
+      {"kind":"winch","gate":2040,"x":2184,"y":214,"label":"解竹排索","action_label":"放竹排破势","radius":205},
+      {"kind":"ward","gate":2780,"x":2910,"y":285,"label":"示警竹筒","action_label":"击竹避火","radius":225}
+    ]
+  },
+  "c1m3": {
+    "width": 3002,
+    "exit": 2926,
+    "style_card": "拔上下两道金桩，绕到阵侧拉门索",
+    "triggers": [36,471,921,1230,1519,1888,2148,2433],
+    "checkpoints": [75,451,901,1210,1499,1868,2128,2413],
+    "waves": [
+      [{"id":"shield","x":246,"y":234,"name":"黑风藤牌手"},{"id":"scout","x":314,"y":279},{"id":"archer","x":393,"y":224}],
+      [{"id":"shield","x":675,"y":268,"name":"黑风藤牌手"},{"id":"scout","x":742,"y":219},{"id":"cart","x":862,"y":279,"name":"寨门绞盘车"}],
+      [{"id":"spear","x":1081,"y":222,"name":"夹道守兵"},{"id":"shield","x":1136,"y":234,"name":"黑风藤牌手"},{"id":"archer","x":1204,"y":213}],
+      [{"id":"bandit","x":1381,"y":274},{"id":"fire","x":1490,"y":232},{"id":"scout","x":1439,"y":215}],
+      [{"id":"scout","x":1668,"y":212},{"id":"raider","x":1721,"y":274,"name":"拖索人"},{"id":"bandit","x":1788,"y":239},{"id":"archer","x":1863,"y":285}],
+      [{"id":"brute","x":2031,"y":283,"name":"把门力士"},{"id":"bandit","x":2078,"y":218},{"id":"scout","x":2122,"y":261}],
+      [{"id":"captain","x":2290,"y":229,"name":"守门头目"},{"id":"shield","x":2359,"y":216,"name":"黑风藤牌手"},{"id":"bandit","x":2401,"y":278}],
+      [{"id":"brute","x":2650,"y":245},{"id":"bandit","x":2709,"y":281},{"id":"archer","x":2773,"y":211},{"id":"cart","x":2818,"y":231,"name":"寨门绞盘车"}]
+    ],
+    "props": [
+      {"kind":"signal","x":90,"y":202,"label":"门旗"},
+      {"kind":"rack","x":390,"y":202,"label":"箭架"},
+      {"kind":"crate","x":633,"y":202,"label":"压舱石"},
+      {"kind":"signal","x":804,"y":202,"label":"索房"},
+      {"kind":"rack","x":982,"y":202,"label":"夹道侧索"},
+      {"kind":"signal","x":1199,"y":202,"label":"外廊旗"},
+      {"kind":"lantern","x":1453,"y":202,"label":"旧油灯"},
+      {"kind":"stone","x":1567,"y":202,"label":"后廊"},
+      {"kind":"crate","x":1738,"y":202,"label":"绳筐"},
+      {"kind":"tent","x":1932,"y":202,"label":"守门棚"},
+      {"kind":"stone","x":2143,"y":202,"label":"旧门墩"},
+      {"kind":"rack","x":2335,"y":202,"label":"绞索架"},
+      {"kind":"chest","x":2490,"y":212,"label":"猎户的扳指","note":"扳指背上刻着一株青禾。旧划痕很深，新划痕更深。"},
+      {"kind":"lantern","x":2562,"y":202,"label":"门楼灯"},
+      {"kind":"rack","x":2832,"y":202,"label":"绳梯"}
+    ],
+    "stagecraft": [
+      {"kind":"winch","gate":921,"x":1066,"y":283,"label":"外廊门索","action_label":"拉索破势","radius":188},
+      {"kind":"barrage","gate":1230,"x":1360,"y":214,"label":"油灯吊索","action_label":"收灯熄火","zone_x":1380,"zone_y":280,"rx":62,"ry":19,"hazard":"fire","damage":8,"period":5.8,"warning":"灯油泼下 · 上排收索"},
+      {"kind":"winch","gate":2148,"x":2274,"y":289,"label":"角楼门索","action_label":"拉索破势","radius":171}
+    ]
+  },
+  "c1m4": {
+    "width": 3600,
+    "exit": 3524,
+    "style_card": "翻席破阵，鸣钟召援；引熊霸踩火",
+    "triggers": [99,513,985,1344,1705,2060,2480,2814,3155],
+    "checkpoints": [79,493,965,1324,1685,2040,2460,2794,3135],
+    "waves": [
+      [{"id":"shield","x":269,"y":248,"name":"黑风藤牌手"},{"id":"scout","x":339,"y":211},{"id":"bandit","x":357,"y":287},{"id":"bandit","x":420,"y":225},{"id":"scout","x":467,"y":265}],
+      [{"id":"brute","x":707,"y":251},{"id":"bandit","x":779,"y":213},{"id":"fire","x":841,"y":280}],
+      [{"id":"shield","x":1152,"y":220,"name":"席前藤牌"},{"id":"archer","x":1279,"y":226},{"id":"spear","x":1211,"y":251,"name":"拦席长矛"}],
+      [{"id":"bandit","x":1493,"y":256},{"id":"scout","x":1550,"y":219},{"id":"bandit","x":1614,"y":278},{"id":"healer","x":1669,"y":247,"name":"随寨药师"}],
+      [{"id":"brute","x":1856,"y":227},{"id":"scout","x":1935,"y":287},{"id":"archer","x":2018,"y":223}],
+      [{"id":"wolf","x":2235,"y":277,"name":"看门犬"},{"id":"wolf","x":2329,"y":223,"name":"看门犬"},{"id":"raider","x":2381,"y":246,"name":"持钩寨丁"}],
+      [{"id":"captain","x":2633,"y":275,"name":"催酒头目"},{"id":"scout","x":2690,"y":218},{"id":"bandit","x":2752,"y":263},{"id":"banner","x":2790,"y":217,"name":"分酒令旗"}],
+      [{"id":"brute","x":2971,"y":281,"name":"左席力士"},{"id":"brute","x":3061,"y":218,"name":"右席力士"}],
+      [{"id":"xiongba","x":3426,"y":252}]
+    ],
+    "props": [
+      {"kind":"lantern","x":88,"y":202,"label":"迎客灯"},
+      {"kind":"crate","x":328,"y":202,"label":"酒坛"},
+      {"kind":"hearth","x":584,"y":202,"label":"烤火盆"},
+      {"kind":"tent","x":812,"y":202,"label":"寨主帐"},
+      {"kind":"chest","x":893,"y":232,"label":"劈开的匾","note":"匾上刻着「替天行道」。背面用炭写着每家该交几斗粮。"},
+      {"kind":"tent","x":1041,"y":202,"label":"席棚"},
+      {"kind":"rack","x":1278,"y":202,"label":"长桌"},
+      {"kind":"crate","x":1510,"y":202,"label":"酒篓"},
+      {"kind":"rack","x":1682,"y":202,"label":"杯架"},
+      {"kind":"hearth","x":1935,"y":202,"label":"温酒炉"},
+      {"kind":"signal","x":2136,"y":202,"label":"席前旗"},
+      {"kind":"crate","x":2285,"y":202,"label":"冰窖"},
+      {"kind":"bell","x":2552,"y":202,"label":"宴钟"},
+      {"kind":"tent","x":2761,"y":202,"label":"空席"},
+      {"kind":"rack","x":2966,"y":202,"label":"旧梁"},
+      {"kind":"signal","x":3174,"y":202,"label":"黑熊旗"},
+      {"kind":"altar","x":3460,"y":202,"label":"聚义案"}
+    ],
+    "stagecraft": [
+      {"kind":"winch","gate":985,"x":1139,"y":285,"label":"长桌绳扣","action_label":"翻席破势","radius":210},
+      {"kind":"barrage","gate":1705,"x":1870,"y":286,"label":"吊炉闩","action_label":"掩炉熄火","zone_x":1850,"zone_y":229,"rx":70,"ry":24,"hazard":"fire","damage":9,"period":5.3,"warning":"炉炭倾倒 · 下排拔闩"},
+      {"kind":"beacon","gate":2480,"x":2621,"y":216,"label":"开席钟","action_label":"鸣钟招援"}
+    ]
+  },
+  "c1s1": {
+    "width": 1000,
+    "exit": 924,
+    "style_card": "两轮各两拨，守灶别追；第二轮取饼",
+    "triggers": [339,339,339,339],
+    "checkpoints": [319,319,319,319],
+    "waves": [
+      [{"id":"bandit","x":178,"y":281},{"id":"bandit","x":682,"y":229},{"id":"scout","x":789,"y":249}],
+      [{"id":"brute","x":730,"y":271},{"id":"archer","x":108,"y":225},{"id":"shield","x":245,"y":232,"name":"黑风藤牌手"},{"id":"scout","x":804,"y":217}],
+      [{"id":"scout","x":216,"y":218},{"id":"wolf","x":126,"y":272},{"id":"raider","x":744,"y":265,"name":"抢食钩手"}],
+      [{"id":"captain","x":264,"y":273,"name":"后巷头目"},{"id":"bandit","x":190,"y":219},{"id":"shield","x":756,"y":224,"name":"黑风藤牌手"},{"id":"archer","x":894,"y":237}]
+    ],
+    "props": [
+      {"kind":"rack","x":89,"y":202,"label":"肉铺牌"},
+      {"kind":"stone","x":276,"y":202,"label":"切肉墩"},
+      {"kind":"hearth","x":511,"y":202,"label":"后灶"},
+      {"kind":"chest","x":623,"y":283,"label":"小围裙","note":"两截旧袖管缝的，一高一低。石大牛说：咱俩总有一个在长。"},
+      {"kind":"crate","x":716,"y":202,"label":"柴堆"},
+      {"kind":"lantern","x":907,"y":202,"label":"后巷灯"}
+    ],
+    "stagecraft": [
+      {"kind":"winch","gate":339,"x":384,"y":279,"label":"前门栓","action_label":"拉栓震敌","first_x":730,"radius":222},
+      {"kind":"supplies","gate":339,"x":475,"y":216,"label":"小满的饼","action_label":"分饼补气血","first_x":216}
+    ]
+  },
+  "c1s2": {
+    "width": 3290,
+    "exit": 3214,
+    "style_card": "循黄线鸣梭破夹，到坡顶截住头子",
+    "triggers": [70,536,1072,1440,1890,2320,2700],
+    "checkpoints": [75,516,1052,1420,1870,2300,2680],
+    "waves": [
+      [{"id":"wolf","x":307,"y":220},{"id":"scout","x":397,"y":272}],
+      [{"id":"trap","x":760,"y":229,"name":"旧猎夹"},{"id":"shield","x":714,"y":266,"name":"黑风藤牌手"},{"id":"archer","x":873,"y":275}],
+      [{"id":"bandit","x":1231,"y":270},{"id":"scout","x":1308,"y":216},{"id":"wolf","x":1409,"y":276}],
+      [{"id":"spear","x":1590,"y":222,"name":"看押长矛"},{"id":"shield","x":1664,"y":235,"name":"黑风藤牌手"},{"id":"archer","x":1768,"y":218}],
+      [{"id":"wolf","x":2044,"y":220},{"id":"wolf","x":2123,"y":281},{"id":"scout","x":2195,"y":251}],
+      [{"id":"raider","x":2485,"y":273,"name":"押送副手"},{"id":"bandit","x":2551,"y":217},{"id":"scout","x":2622,"y":245}],
+      [{"id":"raider","x":2959,"y":257,"name":"押送头子"},{"id":"scout","x":2925,"y":217},{"id":"bandit","x":2868,"y":274}]
+    ],
+    "props": [
+      {"kind":"rack","x":65,"y":202,"label":"织架"},
+      {"kind":"stone","x":406,"y":202,"label":"后坡界"},
+      {"kind":"signal","x":738,"y":202,"label":"黄布条"},
+      {"kind":"chest","x":973,"y":280,"label":"缺线的梭","note":"最后一缕线从石缝穿进竹林。被掳的人也在给后头人指路。"},
+      {"kind":"tent","x":1048,"y":202,"label":"山窝棚"},
+      {"kind":"signal","x":1242,"y":202,"label":"线头"},
+      {"kind":"stone","x":1453,"y":202,"label":"竹栈道"},
+      {"kind":"rack","x":1657,"y":202,"label":"空织架"},
+      {"kind":"lantern","x":1842,"y":202,"label":"坡下灯"},
+      {"kind":"tent","x":2068,"y":202,"label":"旧染棚"},
+      {"kind":"rack","x":2247,"y":202,"label":"挂布架"},
+      {"kind":"signal","x":2545,"y":202,"label":"半截黄线"},
+      {"kind":"stone","x":2786,"y":202,"label":"坡顶"},
+      {"kind":"lantern","x":3103,"y":202,"label":"归灯"}
+    ],
+    "stagecraft": [
+      {"kind":"ward","gate":536,"x":669,"y":213,"label":"响梭","action_label":"鸣梭止夹","radius":216},
+      {"kind":"winch","gate":1440,"x":1574,"y":285,"label":"织机横线","action_label":"扯线绊敌","radius":218},
+      {"kind":"beacon","gate":2320,"x":2468,"y":221,"label":"黄布传信","action_label":"扬布招援"}
+    ]
+  }
+}

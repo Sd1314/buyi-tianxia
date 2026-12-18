@@ -1,0 +1,183 @@
+{
+  "c2m1": {
+    "style_card": "借秤索破盾，过东市再选先救哪头。",
+    "width": 3510,
+    "exit": 3434,
+    "triggers": [66,446,927,1362,1730,2034,2368,2675,3002],
+    "checkpoints": [75,426,907,1342,1710,2014,2348,2655,2982],
+    "waves": [
+      [{"id":"brute","x":242,"y":271,"name":"县尉力士"},{"id":"bandit","x":310,"y":211,"name":"收饷打手"}],
+      [{"id":"spear","x":606,"y":267,"name":"东市枪役"},{"id":"scout","x":714,"y":216,"name":"翻摊游哨"},{"id":"bandit","x":790,"y":282,"name":"收饷打手"}],
+      [{"id":"shield","x":1101,"y":230,"name":"封摊盾役"},{"id":"crossbow","x":1241,"y":222,"name":"瓦檐弩手"},{"id":"bandit","x":1172,"y":284,"name":"收饷打手"}],
+      [{"id":"bandit","x":1542,"y":218,"name":"收饷打手"},{"id":"scout","x":1604,"y":275,"name":"看旗哨"},{"id":"banner","x":1689,"y":219,"name":"封市令旗"}],
+      [{"id":"brute","x":1870,"y":275,"name":"推车力士"},{"id":"scout","x":1946,"y":211,"name":"掠秤快手"}],
+      [{"id":"shield","x":2184,"y":280,"name":"催饷盾役"},{"id":"archer","x":2330,"y":272,"name":"巷口弓手"},{"id":"spear","x":2249,"y":214,"name":"东市枪役"}],
+      [{"id":"duelist","x":2550,"y":247,"name":"执秤门客","hp":105}],
+      [{"id":"bandit","x":2822,"y":221,"name":"拦市打手"},{"id":"archer","x":2948,"y":225,"name":"庙门弓手"},{"id":"scout","x":2892,"y":280,"name":"抢契快手"}],
+      [{"id":"captain","x":3236,"y":247,"name":"东市都伯","hp":118},{"id":"shield","x":3146,"y":215,"name":"城隍巷盾役"},{"id":"bandit","x":3196,"y":278,"name":"收饷打手"},{"id":"scout","x":3328,"y":282,"name":"封街游哨"}]
+    ],
+    "stagecraft": [
+      {"kind":"winch","gate":927,"x":1030,"y":281,"label":"秤杆吊索","radius":240},
+      {"kind":"barrage","gate":2034,"x":2155,"y":216,"label":"棚顶吊闩","action_label":"扣稳棚梁","zone_x":2189,"zone_y":267,"rx":86,"ry":23,"hazard":"quake","damage":8,"period":6.6,"warning":"棚梁将落 · 走上沿"},
+      {"kind":"beacon","gate":3002,"x":3108,"y":282,"label":"街坊灯号"}
+    ]
+  },
+  "c2m2": {
+    "style_card": "抢缆救车，过绞盘靠上找秘匣。",
+    "width": 3600,
+    "exit": 3524,
+    "guard_hp": 150,
+    "triggers": [44,483,1065,1451,1840,2254,2624,2946,3172],
+    "checkpoints": [75,463,1045,1431,1820,2234,2604,2926,3152],
+    "waves": [
+      [{"id":"shield","x":252,"y":224,"name":"河堤盾役"},{"id":"spear","x":333,"y":278,"name":"缉饷差役"}],
+      [{"id":"archer","x":859,"y":278,"name":"税船弓手"},{"id":"scout","x":694,"y":226,"name":"跳板快脚"},{"id":"fire","x":774,"y":214,"name":"纵火打手"}],
+      [{"id":"raider","x":1222,"y":219,"name":"拦江钩手"},{"id":"scout","x":1305,"y":281,"name":"拦车哨"},{"id":"archer","x":1392,"y":215,"name":"舷边弓手"}],
+      [{"id":"spear","x":1639,"y":235,"name":"守桩枪役"},{"id":"shield","x":1713,"y":283,"name":"下栈盾役"},{"id":"cart","x":1800,"y":216,"name":"封港绞盘车"}],
+      [{"id":"brute","x":2004,"y":274,"name":"截车力士"},{"id":"crossbow","x":2150,"y":269,"name":"船楼弩手"},{"id":"scout","x":2082,"y":214,"name":"踏板快脚"}],
+      [{"id":"raider","x":2400,"y":223,"name":"断缆悍卒"},{"id":"bandit","x":2468,"y":284,"name":"收饷打手"},{"id":"fire","x":2558,"y":219,"name":"焚帆火手"}],
+      [{"id":"spear","x":2770,"y":271,"name":"登船枪役"},{"id":"scout","x":2847,"y":211,"name":"水哨"},{"id":"archer","x":2920,"y":279,"name":"桅上弓手"}],
+      [{"id":"raider","x":3082,"y":277,"name":"拦江钩手"},{"id":"bandit","x":3148,"y":218,"name":"藏船打手"}],
+      [{"id":"captain","x":3368,"y":248,"name":"拦江营都伯","hp":117},{"id":"raider","x":3307,"y":278,"name":"截粮钩手"},{"id":"crossbow","x":3467,"y":214,"name":"压船弩手"}]
+    ],
+    "stagecraft": [
+      {"kind":"winch","gate":483,"x":594,"y":282,"label":"卸粮长缆","radius":262,"action_label":"夺缆断势"},
+      {"kind":"supplies","gate":1840,"x":1958,"y":213,"label":"车匠料箱","action_label":"抢修粮车"},
+      {"kind":"winch","gate":3172,"x":3260,"y":219,"label":"拦江母缆","radius":255,"action_label":"夺缆破势"}
+    ]
+  },
+  "c2m3": {
+    "style_card": "守南门，先截火手，留意两翼。",
+    "guard_hp": 155,
+    "triggers": [402,402,402,402,402,402,402],
+    "checkpoints": [382,382,382,382,382,382,382],
+    "waves": [
+      [{"id":"spear","x":287,"y":274,"name":"南仓枪役"},{"id":"shield","x":778,"y":231,"name":"护弩盾役"},{"id":"crossbow","x":919,"y":220,"name":"渡船弩手"}],
+      [{"id":"fire","x":166,"y":268,"name":"纵火打手"},{"id":"scout","x":788,"y":223,"name":"翻墙快脚"},{"id":"bandit","x":305,"y":225,"name":"毁账打手"}],
+      [{"id":"scout","x":273,"y":277,"name":"绕仓快脚"},{"id":"spear","x":728,"y":270,"name":"护旗差役"},{"id":"banner","x":849,"y":266,"name":"催征旗"}],
+      [{"id":"brute","x":838,"y":224,"name":"撞仓力士"},{"id":"scout","x":761,"y":282,"name":"抢印人"},{"id":"archer","x":984,"y":218,"name":"墙头弓手"}],
+      [{"id":"wolf","x":306,"y":276,"name":"巡仓恶犬"},{"id":"fire","x":897,"y":217,"name":"烧账火手"},{"id":"bandit","x":238,"y":218,"name":"撬门打手"},{"id":"scout","x":785,"y":276,"name":"抢印人"}],
+      [{"id":"duelist","x":768,"y":276,"name":"巡仓门客","hp":109},{"id":"spear","x":339,"y":216,"name":"抄后枪役"}],
+      [{"id":"fire","x":155,"y":220,"name":"纵火打手"},{"id":"spear","x":331,"y":232,"name":"缉饷差役"},{"id":"captain","x":862,"y":269,"name":"南仓都伯","hp":119},{"id":"scout","x":957,"y":215,"name":"夺册游哨"}]
+    ],
+    "stagecraft": [
+      {"kind":"barrage","gate":402,"x":465,"y":282,"label":"引火槽","action_label":"合闸熄火","first_x":166,"zone_x":586,"zone_y":242,"rx":65,"ry":25,"hazard":"fire","damage":11,"period":5.4,"warning":"火将烧到仓门 · 左下合闸"},
+      {"kind":"supplies","gate":402,"x":564,"y":283,"label":"守仓粮袋","action_label":"修补仓门","first_x":306},
+      {"kind":"beacon","gate":402,"x":508,"y":213,"label":"守仓灯号","first_x":155}
+    ]
+  },
+  "c2m4": {
+    "style_card": "护苏宛过西关，绿匣可给两人补血。",
+    "width": 3500,
+    "exit": 3424,
+    "guard_hp": 138,
+    "field": {"kind":"orders","calls":[{"gate":813,"first_x":969,"target":"wolf","text":"恶犬扑上路，护住苏宛"},{"gate":1170,"first_x":1333,"target":"fire","text":"敲铜磬，拦住火势"},{"gate":2943,"first_x":3102,"target":"raider","text":"小心上路钩手"}]},
+    "legacy_field": {},
+    "triggers": [62,415,813,1170,1529,1893,2200,2590,2943],
+    "checkpoints": [75,395,793,1150,1509,1873,2180,2570,2923],
+    "waves": [
+      [{"id":"brute","x":241,"y":275,"name":"堵门力士"},{"id":"scout","x":305,"y":221,"name":"翻窗快脚"}],
+      [{"id":"shield","x":613,"y":261,"name":"封巷盾役"},{"id":"crossbow","x":758,"y":273,"name":"楼上弩手"}],
+      [{"id":"wolf","x":969,"y":219,"name":"巡街恶犬"},{"id":"bandit","x":1042,"y":277,"name":"收饷打手"},{"id":"scout","x":1112,"y":227,"name":"抢药哨"}],
+      [{"id":"spear","x":1333,"y":272,"name":"街口枪役"},{"id":"fire","x":1462,"y":225,"name":"烧棚火手"},{"id":"scout","x":1399,"y":211,"name":"翻窗快脚"}],
+      [{"id":"bandit","x":1673,"y":213,"name":"劫药打手"},{"id":"brute","x":1751,"y":277,"name":"掀柜力士"},{"id":"archer","x":1826,"y":269,"name":"棚外弓手"}],
+      [{"id":"scout","x":2035,"y":214,"name":"抢药哨"},{"id":"scout","x":2097,"y":284,"name":"绕后哨"}],
+      [{"id":"captain","x":2386,"y":225,"name":"封路都伯","hp":106},{"id":"spear","x":2479,"y":277,"name":"西巷枪役"},{"id":"crossbow","x":2545,"y":213,"name":"巷尾弩手"}],
+      [{"id":"brute","x":2732,"y":215,"name":"西关力士"},{"id":"fire","x":2872,"y":222,"name":"焚车火手"},{"id":"bandit","x":2794,"y":281,"name":"劫药打手"}],
+      [{"id":"shield","x":3102,"y":280,"name":"关口盾役"},{"id":"raider","x":3184,"y":212,"name":"拖车钩手"},{"id":"archer","x":3250,"y":274,"name":"关上弓手"},{"id":"scout","x":3347,"y":225,"name":"截路游哨"}]
+    ],
+    "stagecraft": [
+      {"kind":"ward","gate":1170,"x":1294,"y":214,"label":"药铺铜磬","radius":236,"action_label":"敲磬镇火"},
+      {"kind":"supplies","gate":2200,"x":2306,"y":283,"label":"杏林药箱"},
+      {"kind":"barrage","gate":2590,"x":2690,"y":218,"label":"关楼火闩","zone_x":2722,"zone_y":280,"rx":77,"ry":20,"hazard":"fire","damage":8,"period":6.4,"warning":"下路要起火 · 上路关闩"}
+    ]
+  },
+  "c2m5": {
+    "style_card": "闯县衙，鸣冤钟能镇住散钱阵。",
+    "width": 3540,
+    "exit": 3464,
+    "triggers": [87,451,779,1113,1510,1948,2260,2610,2960],
+    "checkpoints": [75,431,759,1093,1490,1928,2240,2590,2940],
+    "waves": [
+      [{"id":"shield","x":262,"y":226,"name":"照壁盾役"},{"id":"spear","x":339,"y":280,"name":"缉饷差役"},{"id":"crossbow","x":414,"y":234,"name":"檐下弩手"}],
+      [{"id":"brute","x":615,"y":268,"name":"执杖力士"},{"id":"scout","x":705,"y":218,"name":"抄门游哨"}],
+      [{"id":"captain","x":941,"y":222,"name":"前堂都伯"},{"id":"bandit","x":1033,"y":273,"name":"收卷打手"}],
+      [{"id":"shield","x":1266,"y":278,"name":"守案盾役"},{"id":"spear","x":1340,"y":216,"name":"堂前枪卒"},{"id":"archer","x":1437,"y":273,"name":"堂上弓手"}],
+      [{"id":"shield","x":1694,"y":219,"name":"拦堂盾役"},{"id":"scout","x":1770,"y":275,"name":"护旗快脚"},{"id":"banner","x":1839,"y":276,"name":"堂前皂旗"},{"id":"archer","x":1891,"y":213,"name":"衙前弓手"}],
+      [{"id":"duelist","x":2111,"y":231,"name":"钱家剑客","hp":111},{"id":"bandit","x":2198,"y":280,"name":"弃卷打手"}],
+      [{"id":"spear","x":2416,"y":278,"name":"缉饷差役"},{"id":"brute","x":2480,"y":216,"name":"县尉力士"},{"id":"crossbow","x":2551,"y":275,"name":"台阶弩手"}],
+      [{"id":"scout","x":2757,"y":218,"name":"巡夜游哨"},{"id":"captain","x":2828,"y":277,"name":"后衙都伯","hp":121},{"id":"bandit","x":2899,"y":226,"name":"封门打手"}],
+      [{"id":"tugang","x":3146,"y":280,"hp":258},{"id":"qian","x":3332,"y":215,"hp":207}]
+    ],
+    "stagecraft": [
+      {"kind":"barrage","gate":1113,"x":1219,"y":219,"label":"前堂弩闩","action_label":"断弩阵","zone_x":1270,"zone_y":268,"rx":82,"ry":23,"hazard":"quake","damage":10,"period":5.7,"warning":"下路弩响 · 上路断机"},
+      {"kind":"beacon","gate":2610,"x":2715,"y":284,"label":"证人灯号"},
+      {"kind":"ward","gate":2960,"x":3066,"y":240,"label":"鸣冤钟","radius":259,"action_label":"击钟镇散钱"}
+    ]
+  },
+  "c2s1": {
+    "style_card": "追书箱，末巷看准背箱的快脚。",
+    "limit": 85,
+    "field": {"kind":"orders","calls":[{"gate":745,"first_x":1034,"target":"archer","text":"放下竹帘，抢过檐下"},{"gate":2200,"first_x":2391,"target":"scout","text":"下路追背箱快脚"}]},
+    "legacy_field": {},
+    "triggers": [38,396,745,1110,1447,1837,2200],
+    "checkpoints": [75,376,725,1090,1427,1817,2180],
+    "waves": [
+      [{"id":"shield","x":234,"y":277,"name":"封肆盾役"},{"id":"scout","x":329,"y":217,"name":"夺书快脚"}],
+      [{"id":"spear","x":547,"y":215,"name":"堵巷枪卒"},{"id":"bandit","x":618,"y":278,"name":"砸店打手"}],
+      [{"id":"archer","x":1034,"y":214,"name":"檐上弓手"},{"id":"shield","x":887,"y":222,"name":"护箱盾役"},{"id":"scout","x":960,"y":283,"name":"夺书快脚"}],
+      [{"id":"duelist","x":1271,"y":276,"name":"催债剑客","hp":108}],
+      [{"id":"brute","x":1607,"y":215,"name":"封巷力士"},{"id":"scout","x":1678,"y":277,"name":"送信快脚"},{"id":"archer","x":1747,"y":221,"name":"巷口弓手"}],
+      [{"id":"captain","x":2014,"y":280,"name":"运箱都伯"},{"id":"scout","x":2137,"y":215,"name":"引路快脚"}],
+      [{"id":"scout","x":2391,"y":276,"name":"背书箱的快脚","hp":94},{"id":"shield","x":2343,"y":219,"name":"断后盾役"},{"id":"archer","x":2635,"y":225,"name":"后巷弓手"}]
+    ],
+    "stagecraft": [
+      {"kind":"winch","gate":745,"x":840,"y":279,"label":"书肆竹帘","radius":225,"action_label":"放帘震敌"},
+      {"kind":"beacon","gate":1837,"x":1932,"y":217,"label":"书肆风灯"}
+    ]
+  },
+  "c2s2": {
+    "style_card": "避开浅水，绕过群犬，截住药箱。",
+    "width": 3220,
+    "exit": 3144,
+    "limit": 98,
+    "field": {"kind":"orders","calls":[{"gate":487,"first_x":640,"target":"scout","text":"上岸干路，绕开浅水"},{"gate":1584,"first_x":1745,"target":"raider","text":"换下沿，躲开钩手"},{"gate":2661,"first_x":2856,"target":"raider","text":"收网上船，夺回药箱"}]},
+    "legacy_field": {},
+    "triggers": [80,487,848,1230,1584,1966,2290,2661],
+    "checkpoints": [75,467,828,1210,1564,1946,2270,2641],
+    "waves": [
+      [{"id":"wolf","x":240,"y":213,"name":"寻味犬"},{"id":"raider","x":336,"y":281,"name":"运箱悍卒"}],
+      [{"id":"scout","x":640,"y":213,"name":"探滩快脚"},{"id":"fire","x":757,"y":281,"name":"烧船火手"}],
+      [{"id":"wolf","x":1020,"y":214,"name":"寻味犬"},{"id":"wolf","x":1091,"y":281,"name":"追滩犬"},{"id":"raider","x":1153,"y":230,"name":"摇篙钩手"}],
+      [{"id":"spear","x":1387,"y":281,"name":"截船枪役"},{"id":"archer","x":1513,"y":272,"name":"舱尾弓手"}],
+      [{"id":"raider","x":1745,"y":220,"name":"拖网钩手"},{"id":"scout","x":1824,"y":275,"name":"探滩快脚"},{"id":"archer","x":1882,"y":218,"name":"芦间弓手"}],
+      [{"id":"wolf","x":2111,"y":276,"name":"追滩犬"},{"id":"fire","x":2214,"y":222,"name":"烧船火手"}],
+      [{"id":"brute","x":2447,"y":279,"name":"拦船力士"},{"id":"raider","x":2529,"y":216,"name":"摇篙钩手"},{"id":"bandit","x":2589,"y":270,"name":"推舟打手"}],
+      [{"id":"raider","x":2856,"y":219,"name":"负药箱的篙手","hp":114},{"id":"wolf","x":2807,"y":273,"name":"追滩犬"},{"id":"archer","x":3092,"y":283,"name":"船头弓手"}]
+    ],
+    "stagecraft": [
+      {"kind":"ice","gate":487,"x":622,"y":276,"label":"浅滩","rx":118,"ry":22},
+      {"kind":"ice","gate":1584,"x":1737,"y":225,"label":"暗流","rx":132,"ry":21},
+      {"kind":"winch","gate":2661,"x":2771,"y":220,"label":"旧渔网","radius":240,"action_label":"收网破势"}
+    ]
+  },
+  "c2s3": {
+    "style_card": "金桩一上一下，拔栓可毁两台车。",
+    "triggers": [108,527,1000,1334,1652,1951,2252],
+    "checkpoints": [88,507,980,1314,1632,1931,2232],
+    "waves": [
+      [{"id":"trap","x":353,"y":265,"name":"矿口尖桩"},{"id":"shield","x":434,"y":214,"name":"守井盾役"}],
+      [{"id":"cart","x":863,"y":273,"name":"前井绞盘车"},{"id":"spear","x":774,"y":223,"name":"守桩枪役"},{"id":"brute","x":951,"y":214,"name":"监工力士"}],
+      [{"id":"scout","x":1146,"y":280,"name":"夺牌快脚"},{"id":"brute","x":1216,"y":221,"name":"背石力士"},{"id":"bandit","x":1280,"y":271,"name":"私矿打手"}],
+      [{"id":"hammer","x":1499,"y":226,"name":"采石监工","hp":130},{"id":"scout","x":1575,"y":277,"name":"看索快脚"}],
+      [{"id":"spear","x":1811,"y":279,"name":"堵洞枪卒"},{"id":"archer","x":1914,"y":226,"name":"风井弓手"}],
+      [{"id":"brute","x":2090,"y":221,"name":"封井力士"},{"id":"scout","x":2168,"y":279,"name":"拉索快脚"},{"id":"bandit","x":2217,"y":222,"name":"私矿打手"}],
+      [{"id":"cart","x":2609,"y":228,"name":"后井绞盘车"},{"id":"captain","x":2467,"y":277,"name":"总管工头","hp":119},{"id":"shield","x":2527,"y":217,"name":"护车盾役"}]
+    ],
+    "stagecraft": [
+      {"kind":"barrage","gate":1000,"x":1136,"y":212,"label":"前井闸","zone_x":1176,"zone_y":274,"rx":72,"ry":21,"hazard":"quake","damage":11,"period":5.1,"warning":"下道落石 · 走上道关闸"},
+      {"kind":"winch","gate":1334,"x":1438,"y":284,"label":"旧骡铃索","radius":208},
+      {"kind":"barrage","gate":1951,"x":2054,"y":277,"label":"后井闸","zone_x":2102,"zone_y":224,"rx":86,"ry":21,"hazard":"quake","damage":12,"period":5.1,"warning":"上道落石 · 走下道关闸"}
+    ]
+  }
+}

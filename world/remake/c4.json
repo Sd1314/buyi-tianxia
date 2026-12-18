@@ -1,0 +1,437 @@
+{
+  "c4m1": {
+    "style_card": "守住雪哨，绕冰截骑，见旗先破",
+    "stagecraft": [
+      {"kind": "ice", "gate": 471, "x": 948, "y": 225, "label": "结冰坡", "first_x": 1015, "rx": 117, "ry": 24},
+      {"kind": "winch", "gate": 471, "x": 906, "y": 282, "label": "绊马索", "first_x": 219, "radius": 237},
+      {"kind": "supplies", "gate": 471, "x": 567, "y": 220, "label": "暖毡", "first_x": 306}
+    ],
+    "waves": [
+      [{"id": "wolf", "x": 317, "y": 281, "name": "追雪犬"}, {"id": "scout", "x": 976, "y": 218, "name": "探路哨"}, {"id": "scout", "x": 1070, "y": 280, "name": "后哨"}],
+      [{"id": "rider", "x": 1015, "y": 238}, {"id": "spear", "x": 319, "y": 271, "name": "朔州步卒"}, {"id": "frost", "x": 1140, "y": 281}],
+      [{"id": "shield", "x": 315, "y": 221, "name": "朔州盾卒"}, {"id": "frost", "x": 169, "y": 215}, {"id": "spear", "x": 910, "y": 274, "name": "朔州步卒"}],
+      [{"id": "rider", "x": 219, "y": 279}, {"id": "rider", "x": 1065, "y": 217}, {"id": "banner", "x": 992, "y": 273, "name": "催骑旗"}],
+      [{"id": "brute", "x": 306, "y": 224, "name": "负毡力士"}, {"id": "scout", "x": 228, "y": 277, "name": "逐雪快足"}, {"id": "rider", "x": 1008, "y": 277}],
+      [{"id": "rider", "x": 238, "y": 220}, {"id": "lancer", "x": 1014, "y": 265}, {"id": "frost", "x": 1122, "y": 212}, {"id": "scout", "x": 398, "y": 279}]
+    ],
+    "triggers": [471, 471, 471, 471, 471, 471],
+    "checkpoints": [451, 451, 451, 451, 451, 451]
+  },
+  "c4m2": {
+    "style_card": "金桩断车，关冰眼，再拆双轮",
+    "stagecraft": [
+      {"kind": "ice", "gate": 94, "x": 343, "y": 224, "label": "冰槽", "rx": 119, "ry": 22},
+      {
+        "kind": "barrage",
+        "gate": 1578,
+        "x": 1699,
+        "y": 215,
+        "label": "冰眼闸",
+        "action_label": "合冰闸",
+        "warning": "冰面将裂 · 往上避开",
+        "hazard": "quake",
+        "damage": 10,
+        "period": 5.7,
+        "zone_x": 1818,
+        "zone_y": 272,
+        "rx": 85,
+        "ry": 24
+      },
+      {"kind": "beacon", "gate": 3010, "x": 3116, "y": 286, "label": "工棚号"}
+    ],
+    "waves": [
+      [{"id": "spear", "x": 327, "y": 219, "name": "朔州步卒"}, {"id": "trap", "x": 410, "y": 273}, {"id": "frost", "x": 526, "y": 251}],
+      [{"id": "cart", "x": 956, "y": 219, "name": "冰河机车"}, {"id": "rider", "x": 861, "y": 274}, {"id": "trap", "x": 764, "y": 236}],
+      [{"id": "scout", "x": 1264, "y": 280, "name": "探桥哨"}, {"id": "scout", "x": 1370, "y": 216, "name": "冰上快足"}, {"id": "rider", "x": 1498, "y": 273}],
+      [
+        {"id": "trap", "x": 1805, "y": 212},
+        {"id": "shield", "x": 1762, "y": 273, "name": "朔州盾卒"},
+        {"id": "frost", "x": 1924, "y": 279},
+        {"id": "spear", "x": 1970, "y": 242, "name": "朔州步卒"}
+      ],
+      [{"id": "cart", "x": 2441, "y": 279, "name": "冰河机车"}, {"id": "lancer", "x": 2287, "y": 230}, {"id": "frost", "x": 2542, "y": 214}],
+      [{"id": "brute", "x": 2784, "y": 238, "name": "抬轮力士"}, {"id": "scout", "x": 2851, "y": 285, "name": "放水哨"}, {"id": "crossbow", "x": 2953, "y": 226, "name": "夹岸弩手"}],
+      [{"id": "trap", "x": 3212, "y": 219, "name": "上轮销"}, {"id": "lancer", "x": 3269, "y": 251}, {"id": "trap", "x": 3398, "y": 283, "name": "下轮销"}]
+    ],
+    "triggers": [94, 575, 1108, 1578, 2048, 2620, 3010],
+    "checkpoints": [75, 555, 1088, 1558, 2028, 2600, 2990],
+    "width": 3558,
+    "exit": 3482,
+    "props": [
+      {"kind": "rack", "x": 96, "y": 202, "label": "水车轴"},
+      {"kind": "crate", "x": 351, "y": 202, "label": "松脂箱"},
+      {"kind": "stone", "x": 600, "y": 202, "label": "冰裂石"},
+      {"kind": "signal", "x": 838, "y": 202, "label": "工营旗"},
+      {"kind": "chest", "x": 1049, "y": 284, "label": "没装弦的木鸟", "note": "腹中藏着一张画：云、风和几个孩子，一个兵也没有。"},
+      {"kind": "rack", "x": 1256, "y": 202, "label": "断桥木撑", "flow": true},
+      {"kind": "cart", "x": 1453, "y": 202, "label": "弃囚车", "flow": true},
+      {"kind": "stone", "x": 1726, "y": 202, "label": "墨叉冰缝", "flow": true},
+      {"kind": "lantern", "x": 1923, "y": 202, "label": "冰眼灯", "flow": true},
+      {"kind": "rack", "x": 2050, "y": 202, "label": "索盘"},
+      {"kind": "tent", "x": 2336, "y": 202, "label": "工匠帐"},
+      {"kind": "hearth", "x": 2587, "y": 202, "label": "炭火"},
+      {"kind": "stone", "x": 2733, "y": 202, "label": "露出水面的桥石"},
+      {"kind": "tent", "x": 2948, "y": 202, "label": "工棚"},
+      {"kind": "rack", "x": 3207, "y": 202, "label": "北轮"},
+      {"kind": "rack", "x": 3404, "y": 202, "label": "南轮"}
+    ]
+  },
+  "c4m3": {
+    "style_card": "错步避石，破盾取甲，拦住裴元",
+    "stagecraft": [
+      {"kind": "ice", "gate": 44, "x": 303, "y": 274, "label": "霜栈", "rx": 122, "ry": 22},
+      {"kind": "ice", "gate": 2322, "x": 2534, "y": 219, "label": "背阴冰", "rx": 92, "ry": 22},
+      {"kind": "winch", "gate": 3045, "x": 3202, "y": 279, "label": "垂索", "radius": 246}
+    ],
+    "waves": [
+      [{"id": "rider", "x": 378, "y": 269}, {"id": "frost", "x": 493, "y": 221}],
+      [{"id": "spear", "x": 748, "y": 270, "name": "朔州步卒"}, {"id": "trap", "x": 857, "y": 220}, {"id": "rider", "x": 947, "y": 251}],
+      [{"id": "shield", "x": 1178, "y": 224, "name": "朔州盾卒"}, {"id": "frost", "x": 1312, "y": 236}],
+      [{"id": "spear", "x": 1561, "y": 216, "name": "朔州步卒"}, {"id": "assassin", "x": 1713, "y": 277, "name": "北军暗哨"}, {"id": "rider", "x": 1794, "y": 245}],
+      [
+        {"id": "shield", "x": 2044, "y": 267, "name": "朔州盾卒"},
+        {"id": "crossbow", "x": 2208, "y": 277},
+        {"id": "spear", "x": 2087, "y": 214, "name": "朔州步卒"},
+        {"id": "rider", "x": 2269, "y": 229}
+      ],
+      [{"id": "assassin", "x": 2487, "y": 279, "name": "雪岭伏哨"}, {"id": "rider", "x": 2592, "y": 214}],
+      [{"id": "captain", "x": 2872, "y": 253, "name": "前营都伯"}, {"id": "frost", "x": 2996, "y": 226}, {"id": "scout", "x": 2938, "y": 285, "name": "送令哨"}],
+      [{"id": "lancer", "x": 3344, "y": 246, "name": "裴元", "hp": 146}, {"id": "rider", "x": 3450, "y": 284, "name": "亲从"}, {"id": "scout", "x": 3227, "y": 216, "name": "牵马哨"}]
+    ],
+    "triggers": [44, 560, 1010, 1382, 1852, 2322, 2707, 3045],
+    "checkpoints": [75, 540, 990, 1362, 1832, 2302, 2687, 3025],
+    "width": 3590,
+    "exit": 3514,
+    "props": [
+      {"kind": "stone", "x": 93, "y": 202, "label": "断魂碑"},
+      {"kind": "signal", "x": 320, "y": 202, "label": "山隘旌旗"},
+      {"kind": "stone", "x": 650, "y": 202, "label": "坠石"},
+      {"kind": "tent", "x": 876, "y": 202, "label": "伏兵残帐"},
+      {"kind": "rack", "x": 1155, "y": 202, "label": "折辕"},
+      {"kind": "chest", "x": 1241, "y": 213, "label": "一条褪色的旧护腕", "note": "内面绣了个「裴」字。外面的泥点早洗净，里面的针脚却洗不掉。"},
+      {"kind": "rack", "x": 1530, "y": 202, "label": "旧索栈", "flow": true},
+      {"kind": "stone", "x": 1727, "y": 202, "label": "背风石", "flow": true},
+      {"kind": "tent", "x": 2000, "y": 202, "label": "送信帐", "flow": true},
+      {"kind": "signal", "x": 2197, "y": 202, "label": "前营旌", "flow": true},
+      {"kind": "hearth", "x": 2333, "y": 202, "label": "炭火"},
+      {"kind": "signal", "x": 2673, "y": 202, "label": "白马旗"},
+      {"kind": "stone", "x": 2827, "y": 202, "label": "风鸣壁"},
+      {"kind": "tent", "x": 3001, "y": 202, "label": "前营卫帐"},
+      {"kind": "rack", "x": 3196, "y": 202, "label": "垂索支架"},
+      {"kind": "signal", "x": 3413, "y": 202, "label": "裴字旗"}
+    ]
+  },
+  "c4m4": {
+    "style_card": "绕冰护药车，巷口先拦快哨",
+    "stagecraft": [
+      {"kind": "ice", "gate": 577, "x": 794, "y": 275, "label": "冻街", "rx": 107, "ry": 24},
+      {"kind": "winch", "gate": 2621, "x": 2729, "y": 226, "label": "晒药索", "radius": 233}
+    ],
+    "waves": [
+      [{"id": "spear", "x": 319, "y": 269, "name": "朔州步卒"}, {"id": "frost", "x": 476, "y": 215}],
+      [{"id": "rider", "x": 874, "y": 273}, {"id": "crossbow", "x": 984, "y": 216}, {"id": "scout", "x": 782, "y": 229}],
+      [{"id": "spear", "x": 1346, "y": 279, "name": "朔州步卒"}, {"id": "scout", "x": 1426, "y": 224}, {"id": "rider", "x": 1525, "y": 260}],
+      [
+        {"id": "shield", "x": 1805, "y": 220, "name": "朔州盾卒"},
+        {"id": "frost", "x": 1961, "y": 212},
+        {"id": "assassin", "x": 1886, "y": 277, "name": "北军暗哨"},
+        {"id": "rider", "x": 2053, "y": 251}
+      ],
+      [{"id": "lancer", "x": 2353, "y": 240}, {"id": "rider", "x": 2464, "y": 282}, {"id": "frost", "x": 2578, "y": 219}],
+      [{"id": "brute", "x": 2797, "y": 273, "name": "拦车力士"}, {"id": "scout", "x": 2863, "y": 223, "name": "堵巷快足"}, {"id": "rider", "x": 2950, "y": 254}],
+      [{"id": "shield", "x": 3163, "y": 222, "name": "北门盾卒"}, {"id": "crossbow", "x": 3304, "y": 213, "name": "巷尾弩手"}, {"id": "assassin", "x": 3259, "y": 279, "name": "封巷暗哨"}]
+    ],
+    "triggers": [48, 577, 1159, 1629, 2099, 2621, 3004],
+    "checkpoints": [75, 557, 1139, 1609, 2079, 2601, 2984],
+    "width": 3506,
+    "exit": 3430,
+    "props": [
+      {"kind": "stone", "x": 84, "y": 202, "label": "南市界"},
+      {"kind": "hearth", "x": 377, "y": 202, "label": "煎药炉"},
+      {"kind": "rack", "x": 588, "y": 202, "label": "冻干药篓"},
+      {"kind": "cart", "x": 846, "y": 202, "label": "旧药车"},
+      {"kind": "chest", "x": 1051, "y": 283, "label": "药铺掌柜的账", "note": "二十年前的欠条全没撕。末尾添了行字：若来还钱，一律说账丢了。"},
+      {"kind": "lantern", "x": 1062, "y": 202, "label": "回春灯"},
+      {"kind": "lantern", "x": 1307, "y": 202, "label": "药铺幌", "flow": true},
+      {"kind": "rack", "x": 1504, "y": 202, "label": "药炉木架", "flow": true},
+      {"kind": "crate", "x": 1777, "y": 202, "label": "伤药笼", "flow": true},
+      {"kind": "hearth", "x": 1974, "y": 202, "label": "热汤灶", "flow": true},
+      {"kind": "tent", "x": 2300, "y": 202, "label": "义诊棚"},
+      {"kind": "stone", "x": 2609, "y": 202, "label": "城隘"},
+      {"kind": "rack", "x": 2739, "y": 202, "label": "晾药长架"},
+      {"kind": "cart", "x": 2941, "y": 202, "label": "街坊板车"},
+      {"kind": "hearth", "x": 3099, "y": 202, "label": "出诊炉"},
+      {"kind": "lantern", "x": 3347, "y": 202, "label": "柳宅门灯"}
+    ],
+    "variants": {
+      "save_clinic": {
+        "route_label": "先保杏林 · 过冻街取许家药包",
+        "style_card": "过冻街，取许家药包修车续命",
+        "stagecraft": [
+          {"kind": "ice", "gate": 577, "x": 794, "y": 275, "label": "冻街", "rx": 107, "ry": 24},
+          {"kind": "supplies", "gate": 1629, "x": 1734, "y": 283, "label": "许家药包"},
+          {"kind": "winch", "gate": 2621, "x": 2729, "y": 226, "label": "晒药索", "radius": 233}
+        ]
+      },
+      "seize_pass": {
+        "route_label": "先夺城隘 · 骑兵援路已断",
+        "waves": [
+          [{"id": "spear", "x": 319, "y": 269, "name": "朔州步卒"}, {"id": "frost", "x": 476, "y": 215}],
+          [{"id": "crossbow", "x": 984, "y": 216}, {"id": "scout", "x": 782, "y": 229}],
+          [{"id": "spear", "x": 1346, "y": 279, "name": "朔州步卒"}, {"id": "scout", "x": 1426, "y": 224}],
+          [{"id": "shield", "x": 1805, "y": 220, "name": "朔州盾卒"}, {"id": "frost", "x": 1961, "y": 212}, {"id": "assassin", "x": 1886, "y": 277, "name": "北军暗哨"}],
+          [{"id": "lancer", "x": 2353, "y": 240}, {"id": "frost", "x": 2578, "y": 219}],
+          [{"id": "brute", "x": 2797, "y": 273, "name": "拦车力士"}, {"id": "scout", "x": 2863, "y": 223, "name": "堵巷快足"}],
+          [{"id": "shield", "x": 3163, "y": 222, "name": "北门盾卒"}, {"id": "crossbow", "x": 3304, "y": 213, "name": "巷尾弩手"}, {"id": "assassin", "x": 3259, "y": 279, "name": "封巷暗哨"}]
+        ],
+        "triggers": [48, 577, 1159, 1629, 2099, 2621, 3004],
+        "checkpoints": [75, 557, 1139, 1609, 2079, 2601, 2984],
+        "style_card": "骑援已断，护住药车防暗哨"
+      }
+    }
+  },
+  "c4m5": {
+    "style_card": "借灶补给，封风口，突入车库",
+    "stagecraft": [
+      {"kind": "supplies", "gate": 1214, "x": 1331, "y": 220, "label": "热饭团"},
+      {
+        "kind": "barrage",
+        "gate": 1684,
+        "x": 1787,
+        "y": 222,
+        "label": "灶风口",
+        "action_label": "闭风口",
+        "warning": "灶火反扑 · 走上沿",
+        "hazard": "fire",
+        "damage": 11,
+        "period": 5.4,
+        "zone_x": 1918,
+        "zone_y": 272,
+        "rx": 87,
+        "ry": 24
+      },
+      {"kind": "winch", "gate": 3007, "x": 3131, "y": 286, "label": "落栅索", "radius": 234}
+    ],
+    "waves": [
+      [{"id": "shield", "x": 313, "y": 242, "name": "朔州盾卒"}, {"id": "cart", "x": 556, "y": 280}, {"id": "frost", "x": 471, "y": 217}],
+      [{"id": "rider", "x": 925, "y": 215}, {"id": "banner", "x": 1068, "y": 264}, {"id": "spear", "x": 844, "y": 280, "name": "朔州步卒"}],
+      [{"id": "shield", "x": 1378, "y": 273, "name": "朔州盾卒"}, {"id": "crossbow", "x": 1536, "y": 280}, {"id": "spear", "x": 1501, "y": 216, "name": "朔州步卒"}],
+      [
+        {"id": "captain", "x": 1955, "y": 247},
+        {"id": "spear", "x": 1867, "y": 222, "name": "朔州步卒"},
+        {"id": "scout", "x": 2050, "y": 289},
+        {"id": "fire", "x": 2099, "y": 219, "name": "纵火军士"}
+      ],
+      [{"id": "lancer", "x": 2422, "y": 269}, {"id": "cart", "x": 2586, "y": 225}, {"id": "trap", "x": 2515, "y": 282}],
+      [{"id": "hammer", "x": 2828, "y": 227, "name": "破栅重卒"}, {"id": "scout", "x": 2904, "y": 282, "name": "开门哨"}, {"id": "scout", "x": 2976, "y": 237, "name": "关门哨"}],
+      [{"id": "shield", "x": 3194, "y": 254, "name": "库门盾卒"}, {"id": "cart", "x": 3354, "y": 246, "name": "瓮城主车"}, {"id": "frost", "x": 3414, "y": 283, "name": "库台猎手"}]
+    ],
+    "triggers": [91, 624, 1214, 1684, 2154, 2658, 3007],
+    "checkpoints": [75, 604, 1194, 1664, 2134, 2638, 2987],
+    "width": 3590,
+    "exit": 3514,
+    "props": [
+      {"kind": "lantern", "x": 89, "y": 202, "label": "北门灯"},
+      {"kind": "rack", "x": 355, "y": 202, "label": "瓮城吊索"},
+      {"kind": "crate", "x": 633, "y": 202, "label": "石弹筐"},
+      {"kind": "signal", "x": 911, "y": 202, "label": "令旗"},
+      {"kind": "chest", "x": 1120, "y": 217, "label": "瓮城暗记", "note": "墨羽指着两个刻痕说，这是城里匠人故意留的，一道关门，一道放人。"},
+      {"kind": "hearth", "x": 1184, "y": 202, "label": "火盆"},
+      {"kind": "hearth", "x": 1362, "y": 202, "label": "军厨饭锅", "flow": true},
+      {"kind": "crate", "x": 1559, "y": 202, "label": "杂粮筐", "flow": true},
+      {"kind": "cart", "x": 1832, "y": 202, "label": "空粮车", "flow": true},
+      {"kind": "rack", "x": 2029, "y": 202, "label": "营门横杆", "flow": true},
+      {"kind": "rack", "x": 2386, "y": 202, "label": "车轴架"},
+      {"kind": "stone", "x": 2696, "y": 202, "label": "内库界"},
+      {"kind": "stone", "x": 2723, "y": 202, "label": "守道界"},
+      {"kind": "signal", "x": 2943, "y": 202, "label": "守库旗"},
+      {"kind": "rack", "x": 3141, "y": 202, "label": "落栅"},
+      {"kind": "cart", "x": 3419, "y": 202, "label": "空车库"}
+    ]
+  },
+  "c4m6": {
+    "style_card": "绊骑断旗，留冰符对付吕骁",
+    "stagecraft": [
+      {"kind": "ice", "gate": 74, "x": 276, "y": 277, "label": "马蹄冰", "rx": 116, "ry": 23},
+      {"kind": "winch", "gate": 1160, "x": 1307, "y": 282, "label": "拦马缰", "radius": 263},
+      {"kind": "beacon", "gate": 2964, "x": 3117, "y": 223, "label": "照夜铃"}
+    ],
+    "waves": [
+      [{"id": "rider", "x": 397, "y": 272}, {"id": "frost", "x": 511, "y": 218}],
+      [{"id": "lancer", "x": 891, "y": 240}, {"id": "spear", "x": 822, "y": 279, "name": "朔州步卒"}, {"id": "frost", "x": 1023, "y": 219}],
+      [{"id": "rider", "x": 1446, "y": 216}, {"id": "rider", "x": 1571, "y": 280}, {"id": "banner", "x": 1385, "y": 251, "name": "点兵旗"}],
+      [{"id": "lancer", "x": 1828, "y": 267}, {"id": "frost", "x": 1985, "y": 278}, {"id": "lancer", "x": 1944, "y": 219}],
+      [{"id": "shield", "x": 2274, "y": 278, "name": "台下盾卒"}, {"id": "frost", "x": 2410, "y": 274, "name": "司铃猎手"}, {"id": "assassin", "x": 2365, "y": 219, "name": "摘铃哨"}],
+      [{"id": "duelist", "x": 2796, "y": 256, "name": "掌铃副将", "hp": 118}, {"id": "scout", "x": 2682, "y": 217, "name": "解缰快足"}],
+      [{"id": "lvxiao", "x": 3310, "y": 247}]
+    ],
+    "triggers": [74, 577, 1160, 1630, 2100, 2523, 2964],
+    "checkpoints": [75, 557, 1140, 1610, 2080, 2503, 2944],
+    "width": 3566,
+    "exit": 3490,
+    "props": [
+      {"kind": "stone", "x": 64, "y": 202, "label": "上马石"},
+      {"kind": "rack", "x": 358, "y": 202, "label": "缰桩"},
+      {"kind": "hearth", "x": 575, "y": 202, "label": "铜炉"},
+      {"kind": "signal", "x": 829, "y": 202, "label": "白马大纛"},
+      {"kind": "tent", "x": 1062, "y": 202, "label": "亲卫帐"},
+      {"kind": "chest", "x": 1115, "y": 280, "label": "白缨", "note": "雪落满了掌心。直到进屋，才知道有一小绺白，是马的鬃毛。"},
+      {"kind": "rack", "x": 1308, "y": 202, "label": "拴马栏", "flow": true},
+      {"kind": "hearth", "x": 1505, "y": 202, "label": "马夫铜盆", "flow": true},
+      {"kind": "tent", "x": 1778, "y": 202, "label": "白马亲营", "flow": true},
+      {"kind": "signal", "x": 1975, "y": 202, "label": "亲卫缨旗", "flow": true},
+      {"kind": "bell", "x": 2284, "y": 202, "label": "点兵钟"},
+      {"kind": "rack", "x": 2768, "y": 202, "label": "卸鞍架"},
+      {"kind": "signal", "x": 2951, "y": 202, "label": "白马缨旗"},
+      {"kind": "bell", "x": 3125, "y": 202, "label": "照夜铃架"},
+      {"kind": "altar", "x": 3403, "y": 202, "label": "州牧台"}
+    ]
+  },
+  "c4s1": {
+    "style_card": "先拦追犬，避冰守住老小",
+    "stagecraft": [
+      {"kind": "ice", "gate": 549, "x": 783, "y": 226, "label": "旧车辙", "rx": 128, "ry": 24},
+      {"kind": "supplies", "gate": 1550, "x": 1658, "y": 280, "label": "家眷汤"},
+      {"kind": "beacon", "gate": 2522, "x": 2657, "y": 219, "label": "归乡笛"}
+    ],
+    "waves": [
+      [{"id": "wolf", "x": 310, "y": 218, "name": "前哨犬"}, {"id": "scout", "x": 416, "y": 270, "name": "牵犬哨"}, {"id": "wolf", "x": 492, "y": 237, "name": "追雪犬"}],
+      [{"id": "rider", "x": 887, "y": 286}, {"id": "frost", "x": 982, "y": 230}],
+      [{"id": "scout", "x": 1323, "y": 280}, {"id": "spear", "x": 1245, "y": 223, "name": "朔州步卒"}, {"id": "rider", "x": 1476, "y": 249}],
+      [{"id": "shield", "x": 1746, "y": 222, "name": "朔州盾卒"}, {"id": "crossbow", "x": 1910, "y": 212}, {"id": "captain", "x": 1841, "y": 279}],
+      [{"id": "scout", "x": 2204, "y": 272, "name": "搜路哨"}, {"id": "assassin", "x": 2315, "y": 219, "name": "追踪暗哨"}, {"id": "wolf", "x": 2394, "y": 281, "name": "追雪犬"}],
+      [{"id": "lancer", "x": 2751, "y": 261, "name": "督队长"}, {"id": "rider", "x": 2856, "y": 215}, {"id": "scout", "x": 2943, "y": 279, "name": "收队哨"}]
+    ],
+    "triggers": [77, 549, 1080, 1550, 2020, 2522],
+    "checkpoints": [75, 529, 1060, 1530, 2000, 2502],
+    "width": 3120,
+    "exit": 3044,
+    "props": [
+      {"kind": "stone", "x": 89, "y": 202, "label": "北地石碑"},
+      {"kind": "hearth", "x": 435, "y": 202, "label": "暖脚炭"},
+      {"kind": "tent", "x": 746, "y": 202, "label": "避风帐"},
+      {"kind": "chest", "x": 971, "y": 282, "label": "小号的兵鞋", "note": "鞋是大人的样子，底却只有半个巴掌大。裴元把鞋翻过来，抖干净了雪。"},
+      {"kind": "signal", "x": 1014, "y": 202, "label": "白布旗"},
+      {"kind": "cart", "x": 1228, "y": 202, "label": "空骡车", "flow": true},
+      {"kind": "rack", "x": 1425, "y": 202, "label": "缰绳架", "flow": true},
+      {"kind": "lantern", "x": 1698, "y": 202, "label": "屯门灯", "flow": true},
+      {"kind": "tent", "x": 1895, "y": 202, "label": "家眷棚", "flow": true},
+      {"kind": "rack", "x": 2216, "y": 202, "label": "行李架"},
+      {"kind": "stone", "x": 2504, "y": 202, "label": "归乡岔口"},
+      {"kind": "tent", "x": 2705, "y": 202, "label": "背风棚"},
+      {"kind": "lantern", "x": 2910, "y": 202, "label": "家门灯"}
+    ]
+  },
+  "c4s2": {
+    "style_card": "封落石，绕冰缝，拆掉双闸",
+    "stagecraft": [
+      {
+        "kind": "barrage",
+        "gate": 57,
+        "x": 180,
+        "y": 281,
+        "label": "落石闸",
+        "warning": "磨石下坠 · 靠下走",
+        "hazard": "quake",
+        "damage": 9,
+        "period": 5.25,
+        "zone_x": 324,
+        "zone_y": 227,
+        "rx": 99,
+        "ry": 24
+      },
+      {"kind": "ice", "gate": 1063, "x": 1292, "y": 271, "label": "冰缝", "rx": 115, "ry": 24},
+      {"kind": "ward", "gate": 2498, "x": 2642, "y": 225, "label": "泄水牌", "radius": 255}
+    ],
+    "waves": [
+      [{"id": "trap", "x": 320, "y": 251}, {"id": "trap", "x": 404, "y": 215}, {"id": "crossbow", "x": 468, "y": 283}],
+      [{"id": "cart", "x": 941, "y": 240, "name": "桥索机关"}, {"id": "trap", "x": 779, "y": 277}, {"id": "frost", "x": 1021, "y": 210}],
+      [{"id": "trap", "x": 1301, "y": 279}, {"id": "spear", "x": 1239, "y": 218, "name": "朔州步卒"}, {"id": "crossbow", "x": 1409, "y": 212}],
+      [{"id": "shield", "x": 1712, "y": 265, "name": "朔州盾卒"}, {"id": "frost", "x": 1840, "y": 273}, {"id": "scout", "x": 1783, "y": 213}, {"id": "rider", "x": 1950, "y": 230}],
+      [{"id": "trap", "x": 2220, "y": 215}, {"id": "cart", "x": 2411, "y": 285, "name": "桥索机关"}, {"id": "spear", "x": 2323, "y": 237, "name": "朔州步卒"}],
+      [
+        {"id": "trap", "x": 2734, "y": 284, "name": "南磨闸"},
+        {"id": "brute", "x": 2682, "y": 224, "name": "抬闸力士"},
+        {"id": "frost", "x": 2892, "y": 272},
+        {"id": "trap", "x": 2979, "y": 215, "name": "北磨闸"}
+      ]
+    ],
+    "triggers": [57, 528, 1063, 1533, 2003, 2498],
+    "checkpoints": [75, 508, 1043, 1513, 1983, 2478],
+    "width": 3160,
+    "exit": 3084,
+    "props": [
+      {"kind": "rack", "x": 62, "y": 202, "label": "桥索"},
+      {"kind": "stone", "x": 274, "y": 202, "label": "冰缝"},
+      {"kind": "crate", "x": 521, "y": 202, "label": "木楔"},
+      {"kind": "rack", "x": 820, "y": 202, "label": "断索架"},
+      {"kind": "chest", "x": 997, "y": 284, "label": "削去棱角的木楔", "note": "墨羽用拇指推了推：师父留的手。用手就能卸，不必再动刀。"},
+      {"kind": "stone", "x": 1211, "y": 202, "label": "废磨盘", "flow": true},
+      {"kind": "rack", "x": 1408, "y": 202, "label": "木闸柄", "flow": true},
+      {"kind": "crate", "x": 1681, "y": 202, "label": "压槽石", "flow": true},
+      {"kind": "signal", "x": 1878, "y": 202, "label": "泄水白旗", "flow": true},
+      {"kind": "signal", "x": 2050, "y": 202, "label": "墨线标记"},
+      {"kind": "lantern", "x": 2379, "y": 202, "label": "风灯"},
+      {"kind": "stone", "x": 2578, "y": 202, "label": "磨房石界"},
+      {"kind": "rack", "x": 2721, "y": 202, "label": "南磨臂"},
+      {"kind": "signal", "x": 2840, "y": 202, "label": "墨线旗"},
+      {"kind": "rack", "x": 2995, "y": 202, "label": "北磨臂"}
+    ]
+  },
+  "c4s3": {
+    "style_card": "守住医馆，再护药车更耐打",
+    "stagecraft": [
+      {"kind": "ward", "gate": 422, "x": 402, "y": 269, "label": "湿毡", "first_x": 794, "radius": 267},
+      {"kind": "supplies", "gate": 422, "x": 570, "y": 223, "label": "回春汤", "first_x": 974},
+      {"kind": "winch", "gate": 422, "x": 862, "y": 276, "label": "门闩索", "first_x": 823, "radius": 232}
+    ],
+    "waves": [
+      [{"id": "shield", "x": 794, "y": 270, "name": "朔州盾卒"}, {"id": "scout", "x": 226, "y": 220}, {"id": "fire", "x": 934, "y": 282, "name": "纵火军士"}],
+      [{"id": "spear", "x": 254, "y": 278, "name": "朔州步卒"}, {"id": "scout", "x": 187, "y": 220}, {"id": "shield", "x": 861, "y": 264, "name": "朔州盾卒"}],
+      [{"id": "scout", "x": 233, "y": 272, "name": "翻墙哨"}, {"id": "scout", "x": 909, "y": 215, "name": "截药哨"}, {"id": "assassin", "x": 1075, "y": 276, "name": "北军暗哨"}],
+      [{"id": "assassin", "x": 974, "y": 218, "name": "北军暗哨"}, {"id": "shield", "x": 274, "y": 269, "name": "朔州盾卒"}, {"id": "crossbow", "x": 140, "y": 278}],
+      [{"id": "brute", "x": 262, "y": 252, "name": "拆门力士"}, {"id": "scout", "x": 195, "y": 214, "name": "抬门快足"}, {"id": "spear", "x": 914, "y": 285, "name": "征屋步卒"}],
+      [{"id": "lancer", "x": 823, "y": 233}, {"id": "assassin", "x": 217, "y": 281, "name": "北军暗哨"}, {"id": "frost", "x": 968, "y": 221}]
+    ],
+    "triggers": [422, 422, 422, 422, 422, 422],
+    "checkpoints": [402, 402, 402, 402, 402, 402]
+  },
+  "c4s4": {
+    "style_card": "追令过三亭，走外线避冰",
+    "stagecraft": [
+      {"kind": "beacon", "gate": 84, "x": 214, "y": 278, "label": "一亭急号"},
+      {"kind": "ice", "gate": 1038, "x": 1294, "y": 275, "label": "马蹄辙", "rx": 111, "ry": 23},
+      {"kind": "winch", "gate": 2436, "x": 2598, "y": 216, "label": "拴马索", "radius": 244}
+    ],
+    "waves": [
+      [{"id": "scout", "x": 328, "y": 220}, {"id": "wolf", "x": 410, "y": 272}],
+      [{"id": "rider", "x": 898, "y": 219}, {"id": "frost", "x": 990, "y": 283}],
+      [{"id": "trap", "x": 1281, "y": 251}, {"id": "rider", "x": 1435, "y": 272}],
+      [{"id": "scout", "x": 1738, "y": 212}, {"id": "spear", "x": 1658, "y": 276, "name": "朔州步卒"}, {"id": "rider", "x": 1883, "y": 266}],
+      [{"id": "assassin", "x": 2227, "y": 271, "name": "北军暗哨"}, {"id": "shield", "x": 2137, "y": 216, "name": "朔州盾卒"}, {"id": "frost", "x": 2308, "y": 222}],
+      [{"id": "rider", "x": 2675, "y": 279, "name": "驿道前骑"}, {"id": "rider", "x": 2784, "y": 217, "name": "驿道后骑"}, {"id": "scout", "x": 2847, "y": 257, "name": "截令快足"}],
+      [{"id": "duelist", "x": 3167, "y": 235, "name": "护令剑客"}, {"id": "scout", "x": 3283, "y": 279, "name": "守亭急脚"}]
+    ],
+    "triggers": [84, 542, 1038, 1496, 1966, 2436, 2923],
+    "checkpoints": [75, 522, 1018, 1476, 1946, 2416, 2903],
+    "width": 3465,
+    "exit": 3389,
+    "props": [
+      {"kind": "stone", "x": 94, "y": 202, "label": "雪线"},
+      {"kind": "signal", "x": 372, "y": 202, "label": "第一亭"},
+      {"kind": "tent", "x": 772, "y": 202, "label": "第二亭"},
+      {"kind": "stone", "x": 1021, "y": 202, "label": "十里碑"},
+      {"kind": "chest", "x": 1143, "y": 214, "label": "一枚小竹管", "note": "密信早被取走。管底藏着一粒糖，纸上写着：爹，这回跑慢些。"},
+      {"kind": "rack", "x": 1296, "y": 202, "label": "拴马桩"},
+      {"kind": "cart", "x": 1644, "y": 202, "label": "换马车", "flow": true},
+      {"kind": "rack", "x": 1841, "y": 202, "label": "驿道木栏", "flow": true},
+      {"kind": "hearth", "x": 2114, "y": 202, "label": "焚令灶", "flow": true},
+      {"kind": "lantern", "x": 2311, "y": 202, "label": "废令驿灯", "flow": true},
+      {"kind": "signal", "x": 2530, "y": 202, "label": "前哨旗"},
+      {"kind": "lantern", "x": 2809, "y": 202, "label": "驿灯"},
+      {"kind": "signal", "x": 3033, "y": 202, "label": "第三亭"},
+      {"kind": "hearth", "x": 3217, "y": 202, "label": "热汤灶"},
+      {"kind": "tent", "x": 3354, "y": 202, "label": "收文帐"}
+    ]
+  }
+}
